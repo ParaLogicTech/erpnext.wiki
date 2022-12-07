@@ -1,4 +1,37 @@
-## **Create a Vehicle Quotation** 
-You can create a Vehicle Quotation from the create dropdown. Relevant field values will be copied over.
+## **Vehicle Quotation**
+A quotation is an estimated cost of the products/services you're selling to your future/present customer. 
+
+## **Create a Vehicle Quotation**
+
+1. You can make a Vehicle Quotation from the create dropdown in the lead form. Relevant field values will be copied over.
+
+![13](https://user-images.githubusercontent.com/58623315/206169599-abfe89d4-96c6-4110-b513-34c101630755.png)
+
+2. You can make a Vehicle Quotation from the create dropdown in the opportunity form. Relevant field values will be copied over.
 
 ![8](https://user-images.githubusercontent.com/58623315/206129625-9e805f82-01ac-4112-9fdd-bb7ee469da3a.png)
+
+3. To access the Quotation list, go to:
+
+> Home > Vehicles > Pre-Sales > Vehicle Quotation 
+
+1. Go to the Vehicle Quotation list, and click on New.
+2. Select if the Vehicle Quotation is to a Customer or a Lead from the 'Quotation To' field.
+3. Enter the Customer/Lead name.
+4. Once you select the customer/lead name, all the relevant data will be fetched from the lead and opportunity including contact details, customer details, address, vehicle & Delivery details.
+
+![screencapture-testerp-hyundai-south-app-vehicle-quotation-new-vehicle-quotation-1-2022-12-07-16_45_05](https://user-images.githubusercontent.com/58623315/206171578-eba367a6-6797-4820-bb24-c5f6f5c7b025.png)
+
+
+5. Payment terms will be fetched by the vehicle which we selected earlier with the salesperson's name. 
+
+![15](https://user-images.githubusercontent.com/58623315/206172794-3e0254fe-3b16-4c76-93c8-a855e7e5ded9.png)
+
+In case if person rejected the quotation you change the status to the lost quotation by clicking on the top right button named **set as lost**, entering the quotation lost reason with details, and declared lost. 
+
+![image (7)](https://user-images.githubusercontent.com/58623315/206174185-9c4f03fa-ba14-4ce5-8e9b-4d232f48b06f.png)
+
+
+If a person isn't responding during the validity days, the quotation is automatically marked as expired.
+
+![16](https://user-images.githubusercontent.com/58623315/206174573-dabd93c0-66f8-4e99-a1c3-83d33b3b398e.png)
