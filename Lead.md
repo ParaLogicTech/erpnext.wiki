@@ -1,4 +1,5 @@
 **A lead is a potential customer who might be interested in your products or services.**
+
 To access the Lead list, go to:
 > Home > CRM > Sales Pipeline > Lead
 
