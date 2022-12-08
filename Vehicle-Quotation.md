@@ -21,10 +21,10 @@ There are three ways of making vehicle quotations. Following are the ways.
 
 > Home > Vehicles > Pre-Sales > Vehicle Quotation 
 
+Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
+
 ![19](https://user-images.githubusercontent.com/58623315/206404453-018ac233-e1b6-40bd-9bec-86444be17cda.png)
 
-
-Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 
 
 ## **Vehicle Quotation Form**
