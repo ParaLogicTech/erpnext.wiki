@@ -1,7 +1,10 @@
 ## **Vehicle Quotation**
+
 A quotation is an estimated cost of the products/services you're selling to your future/present customer. 
 
 ## **How to Create a Vehicle Quotation**
+
+There are three ways of making vehicle quotations. Below we listed the ways.
 
 1. You can make a Vehicle Quotation from the create dropdown in the lead form. Relevant field values will be copied over.
 
@@ -18,8 +21,15 @@ A quotation is an estimated cost of the products/services you're selling to your
 
 > Home > Vehicles > Pre-Sales > Vehicle Quotation 
 
+![19](https://user-images.githubusercontent.com/58623315/206404453-018ac233-e1b6-40bd-9bec-86444be17cda.png)
 
-1. Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
+
+Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
+
+
+## **Vehicle Quotation Form**
+
+1. After Clicking the Add vehicle Quotation button, a form will appear on the screen.
 2. Select if the Vehicle Quotation is to a Customer or a Lead from the "Quotation To" field.
 3. Enter the Customer/Lead name.
 4. Once you select the customer/lead name, all the relevant data will be fetched from the lead and opportunity including contact details, customer details, address, vehicle, and Delivery details along with the lead and opportunity number.
@@ -33,13 +43,13 @@ A quotation is an estimated cost of the products/services you're selling to your
 ![15](https://user-images.githubusercontent.com/58623315/206172794-3e0254fe-3b16-4c76-93c8-a855e7e5ded9.png)
 
 
-In case if person rejected the quotation you change the status to the lost quotation by clicking on the top right button named **set as lost**, entering the quotation lost reason with details, and declared lost. 
+6. In case if person rejected the quotation you change the status to the lost quotation by clicking on the top right button named **set as lost**, entering the quotation lost reason with details and declared lost. 
 
 
 ![image (7)](https://user-images.githubusercontent.com/58623315/206174185-9c4f03fa-ba14-4ce5-8e9b-4d232f48b06f.png)
 
 
 
-If a person isn't responding during the validity days, the quotation is automatically marked as expired.
+7. If a person isn't responding during the validity days, the quotation is automatically marked as expired.
 
 ![16](https://user-images.githubusercontent.com/58623315/206174573-dabd93c0-66f8-4e99-a1c3-83d33b3b398e.png)
