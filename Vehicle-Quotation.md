@@ -1,22 +1,22 @@
-## **Vehicle Quotation**
+# **Vehicle Quotation**
 
 A quotation is an estimated cost of the products/services you're selling to your future/present customer. 
 
-## **How to Create a Vehicle Quotation**
+# **How to Create a Vehicle Quotation**
 
 There are three ways of making Vehicle Quotations. 
 
-1. Creating a Vehicle Quotation from the **Opportunity** form.
+### 1. Creating a Vehicle Quotation from the **Opportunity** form.
 
 ![8](https://user-images.githubusercontent.com/58623315/206129625-9e805f82-01ac-4112-9fdd-bb7ee469da3a.png)
 
 
-2. Creating a Vehicle Quotation from the **Lead** form if Opportunity does not exist.
+### 2. Creating a Vehicle Quotation from the **Lead** form if Opportunity does not exist.
 
 ![13](https://user-images.githubusercontent.com/58623315/206169599-abfe89d4-96c6-4110-b513-34c101630755.png)
 
 
-3. Creating a Vehicle Quotation manually:
+### 3. Creating a Vehicle Quotation manually:
 
 > Home > Vehicles > Pre-Sales > Vehicle Quotation 
 
@@ -25,7 +25,7 @@ Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 ![19](https://user-images.githubusercontent.com/58623315/206404453-018ac233-e1b6-40bd-9bec-86444be17cda.png)
 
 
-## **Vehicle Quotation Form**
+# **Vehicle Quotation Form**
 
 1. After clicking the "Add Vehicle Quotation" button, a form will appear on the screen.
 2. Select if the Vehicle Quotation is to a Customer or a Lead from the "Quotation To" field.
@@ -37,12 +37,12 @@ Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 ![screencapture-testerp-hyundai-south-app-vehicle-quotation-new-vehicle-quotation-1-2022-12-07-16_45_05](https://user-images.githubusercontent.com/58623315/206171578-eba367a6-6797-4820-bb24-c5f6f5c7b025.png)
 
 
-5. Payment terms will be fetched by the vehicle which we selected earlier with the salesperson's name. 
+### 5. Payment terms will be fetched by the vehicle which we selected earlier with the salesperson's name. 
 
 ![15](https://user-images.githubusercontent.com/58623315/206172794-3e0254fe-3b16-4c76-93c8-a855e7e5ded9.png)
 
 
-6. In case if person rejected the quotation you change the status to the lost quotation by clicking on the top right button named **set as lost**, entering the quotation lost reason with details and declared lost. 
+### 6. In case if person rejected the quotation you change the status to the lost quotation by clicking on the top right button named **set as lost**, entering the quotation lost reason with details and declared lost. 
 
 
 ![image (7)](https://user-images.githubusercontent.com/58623315/206174185-9c4f03fa-ba14-4ce5-8e9b-4d232f48b06f.png)
