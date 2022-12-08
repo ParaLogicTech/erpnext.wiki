@@ -6,12 +6,16 @@ A quotation is an estimated cost of the products/services you're selling to your
 
 There are three ways of making Vehicle Quotations. 
 
-### 1. Creating a Vehicle Quotation from the **Opportunity** form.
+### 1. Vehicle Quotation from **Opportunity** form.
+
+If an Opportunity already exists against the Lead/Customer, then you should create the Vehicle Quotation the Opportunity form so that all the relevant details are picked and the quotation is linked to the opportunity.
 
 ![8](https://user-images.githubusercontent.com/58623315/206129625-9e805f82-01ac-4112-9fdd-bb7ee469da3a.png)
 
 
-### 2. Creating a Vehicle Quotation from the **Lead** form if Opportunity does not exist.
+### 2. Vehicle Quotation from the **Lead** form.
+
+If an Opportunity does not exist against a Lead, then you can also create a Vehicle Quotation directly from the Lead form.
 
 ![13](https://user-images.githubusercontent.com/58623315/206169599-abfe89d4-96c6-4110-b513-34c101630755.png)
 
