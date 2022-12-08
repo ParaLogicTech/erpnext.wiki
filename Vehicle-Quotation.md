@@ -1,8 +1,8 @@
-## **Vehicle Quotation**
+>> ## **Vehicle Quotation**
 
 A quotation is an estimated cost of the products/services you're selling to your future/present customer. 
 
-## **How to Create a Vehicle Quotation**
+>> ## **How to Create a Vehicle Quotation**
 
 There are three ways of making vehicle quotations. Following are the ways.
 
@@ -27,7 +27,7 @@ Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 
 
 
-## **Vehicle Quotation Form**
+>> ## **Vehicle Quotation Form**
 
 1. After Clicking the Add vehicle Quotation button, a form will appear on the screen.
 2. Select if the Vehicle Quotation is to a Customer or a Lead from the "Quotation To" field.
@@ -47,7 +47,6 @@ Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 
 
 ![image (7)](https://user-images.githubusercontent.com/58623315/206174185-9c4f03fa-ba14-4ce5-8e9b-4d232f48b06f.png)
-
 
 
 7. If a person isn't responding during the validity days, the quotation is automatically marked as expired.
