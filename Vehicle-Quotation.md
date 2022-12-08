@@ -1,7 +1,7 @@
 ## **Vehicle Quotation**
 A quotation is an estimated cost of the products/services you're selling to your future/present customer. 
 
-## **Create a Vehicle Quotation**
+## **How to Create a Vehicle Quotation**
 
 1. You can make a Vehicle Quotation from the create dropdown in the lead form. Relevant field values will be copied over.
 
