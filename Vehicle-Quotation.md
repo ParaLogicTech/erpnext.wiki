@@ -19,10 +19,10 @@ A quotation is an estimated cost of the products/services you're selling to your
 > Home > Vehicles > Pre-Sales > Vehicle Quotation 
 
 
-1. Go to the Vehicle Quotation list, and click on New.
-2. Select if the Vehicle Quotation is to a Customer or a Lead from the 'Quotation To' field.
+1. Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
+2. Select if the Vehicle Quotation is to a Customer or a Lead from the "Quotation To" field.
 3. Enter the Customer/Lead name.
-4. Once you select the customer/lead name, all the relevant data will be fetched from the lead and opportunity including contact details, customer details, address, vehicle & Delivery details.
+4. Once you select the customer/lead name, all the relevant data will be fetched from the lead and opportunity including contact details, customer details, address, vehicle, and Delivery details along with the lead and opportunity number.
 
 
 ![screencapture-testerp-hyundai-south-app-vehicle-quotation-new-vehicle-quotation-1-2022-12-07-16_45_05](https://user-images.githubusercontent.com/58623315/206171578-eba367a6-6797-4820-bb24-c5f6f5c7b025.png)
