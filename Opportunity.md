@@ -2,7 +2,7 @@
 
 **Opportunity is a qualified lead.**
 
->> ## 1. How to Create an Opportunity
+>> ## **How to Create an Opportunity**
 
 1. You can go to a Lead with 'Open' status and select “Opportunity” under **Create** dropdown as shown below.
  
