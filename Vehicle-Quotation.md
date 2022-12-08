@@ -1,6 +1,4 @@
-# **Vehicle Quotation**
-
-A quotation is an estimated cost of the products/services you're selling to your future/present customer. 
+A Vehicle Quotation is an estimated cost and delivery time of the vehicles you're selling to your future/present customer. 
 
 # **How to Create a Vehicle Quotation**
 
