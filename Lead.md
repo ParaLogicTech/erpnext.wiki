@@ -4,7 +4,7 @@ To access the Lead list, go to:
 > Home > CRM > Sales Pipeline > Lead
 
 ---
-## 1. How to Create a Lead
+>> ## **How to Create a Lead**
 
 1. Go to the Lead list and click on New.
 2. If the lead is from any organization, check the 'Lead is an Organization' checkbox. Notice that the 'Organization Name' field becomes mandatory when you check. Enter the Company Name.
