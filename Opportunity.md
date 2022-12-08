@@ -71,7 +71,7 @@ After clicking the submit follow-up, remarks will be shown at the end of the opp
 
 ![screencapture-testerp-hyundai-south-app-opportunity-OPP-00011-2022-12-07-13_45_12](https://user-images.githubusercontent.com/58623315/206131630-91644701-fa50-478f-a0a8-2b34114e2e7e.png)
 
-## **Opportunity Status**
+>> ## **Opportunity Status**
 
 Status is an important field in the Opportunity. You can set the status manually and also it will be updated automatically based on your actions against the opportunity. The following are statuses 
 
