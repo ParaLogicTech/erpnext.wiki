@@ -32,19 +32,16 @@ Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 1. After clicking the "Add Vehicle Quotation" button, a form will appear on the screen.
 2. Select if the Vehicle Quotation is to a Customer or a Lead from the "Quotation To" field.
 3. Enter the Customer/Lead Name.
-4. Once you select the Customer/Lead, details will be fetched from the Customer or Lead, including contact details, customer details, address.
-5. 
+4. Once you select the Customer/Lead, details will be fetched from the Customer or Lead, including contact details, customer details, and address.
+5. Enter the vehicle details, like vehicle variant, color, and delivery period.
+6. Enter sales person name in sales team table 
 
 
 ![screencapture-testerp-hyundai-south-app-vehicle-quotation-new-vehicle-quotation-1-2022-12-07-16_45_05](https://user-images.githubusercontent.com/58623315/206171578-eba367a6-6797-4820-bb24-c5f6f5c7b025.png)
 
 
-### 5. Payment terms will be fetched by the vehicle which we selected earlier with the salesperson's name. 
 
-![15](https://user-images.githubusercontent.com/58623315/206172794-3e0254fe-3b16-4c76-93c8-a855e7e5ded9.png)
-
-
-### 6. In case if person rejected the quotation you change the status to the lost quotation by clicking on the top right button named **set as lost**, entering the quotation lost reason with details and declared lost. 
+6. In case if person rejected the quotation you change the status to the lost quotation by clicking on the top right button named **set as lost**, entering the quotation lost reason with details and declared lost. 
 
 
 ![image (7)](https://user-images.githubusercontent.com/58623315/206174185-9c4f03fa-ba14-4ce5-8e9b-4d232f48b06f.png)
