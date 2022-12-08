@@ -4,7 +4,7 @@ A quotation is an estimated cost of the products/services you're selling to your
 
 ## **How to Create a Vehicle Quotation**
 
-There are three ways of making vehicle quotations. Below we listed the ways.
+There are three ways of making vehicle quotations. Following are the ways.
 
 1. You can make a Vehicle Quotation from the create dropdown in the lead form. Relevant field values will be copied over.
 
