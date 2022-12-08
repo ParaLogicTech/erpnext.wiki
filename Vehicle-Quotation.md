@@ -39,7 +39,7 @@ Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 
 ![screencapture-testerp-hyundai-south-app-vehicle-quotation-new-vehicle-quotation-1-2022-12-07-16_45_05](https://user-images.githubusercontent.com/58623315/206171578-eba367a6-6797-4820-bb24-c5f6f5c7b025.png)
 
-
+7. Enter terms & conditions as shown below 
 
 6. In case if person rejected the quotation you change the status to the lost quotation by clicking on the top right button named **set as lost**, entering the quotation lost reason with details and declared lost. 
 
