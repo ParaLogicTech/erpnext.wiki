@@ -1,14 +1,12 @@
->> ## **Opportunity**
+Opportunity is a qualified lead.
 
-**Opportunity is a qualified lead.**
-
->> ## **How to Create an Opportunity**
+## **How to Create an Opportunity**
 
 1. You can go to a Lead with 'Open' status and select “Opportunity” under **Create** dropdown as shown below.
  
 ![1](https://user-images.githubusercontent.com/58623315/206114039-05fc1b5c-613a-41b2-8b1f-407114d2f874.png)
 
->> Or
+Or
 
 To access the Opportunity list, go to:
 
@@ -17,7 +15,7 @@ To access the Opportunity list, go to:
 ![20](https://user-images.githubusercontent.com/58623315/206409467-1cee89ed-7ed1-45fb-b76b-73253b260395.png)
 
 
->> ## **Opportunity Form**
+##  **Opportunity Form**
 
 1. Go to the Opportunity list and click on 'New'.
 2. In 'Opportunity From', select Lead if the opportunity is from a lead, select Customer if the opportunity is from a customer
@@ -45,7 +43,7 @@ To access the Opportunity list, go to:
 ![4 (1)](https://user-images.githubusercontent.com/58623315/206124769-342c1654-016b-45f1-8cd3-6726724e7545.png)
 
 
->> ## **Reminders to Follow Up on Opportunities**
+# ## **Reminders to Follow Up on Opportunities**
 
 1. It is important to reach out to opportunities from time to time and build relationships. You can use the **communication button** on the top right and schedule follow-up as shown below 
 
@@ -71,7 +69,7 @@ After clicking the submit follow-up, remarks will be shown at the end of the opp
 
 ![screencapture-testerp-hyundai-south-app-opportunity-OPP-00011-2022-12-07-13_45_12](https://user-images.githubusercontent.com/58623315/206131630-91644701-fa50-478f-a0a8-2b34114e2e7e.png)
 
->> ## **Opportunity Status**
+## **Opportunity Status**
 
 Status is an important field in the Opportunity. You can set the status manually and also it will be updated automatically based on your actions against the opportunity. The following are statuses 
 
