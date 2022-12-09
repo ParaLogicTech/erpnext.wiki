@@ -56,12 +56,13 @@ To access the Opportunity list, go to:
 
 3. Once you schedule the follow-up, it'll be added to the follow-up table as below
 
-![6](https://user-images.githubusercontent.com/58623315/206686696-e5c54eb8-33a5-4672-b0a9-57ae1b71ece3.png)
+![27](https://user-images.githubusercontent.com/58623315/206691085-f1aa5941-70dd-4894-9d16-03fffaeed51f.png)
 
-4. Once you take follow-up from the lead, you submit the communication by clicking the top right button 'communication' by adding the real contact date and remarks.
+
+4. Once you take a follow-up from the lead, you submit the communication by clicking the top right button 'communication' by adding the real contact date and remarks.
 After clicking the submit follow-up, remarks will be shown at the end of the opportunity while the actual contact date shows in the follow-up table as follow
 
-![7](https://user-images.githubusercontent.com/58623315/206687282-142c9b71-83b1-4305-a7cc-358e16371202.png)
+![28](https://user-images.githubusercontent.com/58623315/206691852-351ebeba-b610-4635-883c-bad74a54bcd8.png)
 
 
 5. If you do not receive a response from an opportunity for a certain number of days, you may want that opportunity to be closed automatically or you can also add the lost reason by using the status button as shown below.
