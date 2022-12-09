@@ -12,9 +12,9 @@ To access the Opportunity list, go to:
 ![20](https://user-images.githubusercontent.com/58623315/206409467-1cee89ed-7ed1-45fb-b76b-73253b260395.png)
 
 
-### Opportunity From Lead
+### 2. Opportunity From Lead
 
-1. You can go to a Lead and select “Opportunity” under **Create** dropdown as shown below.
+ You can go to a Lead and select “Opportunity” under **Create** dropdown as shown below.
  
 ![23](https://user-images.githubusercontent.com/58623315/206685362-fa78505f-4ed4-48f2-9ab8-11aa9cbbe281.png)
 
