@@ -2,13 +2,9 @@
 
 # **How to Create an Opportunity**
 
-1. You can go to a Lead with 'Open' status and select “Opportunity” under **Create** dropdown as shown below.
- 
-![23](https://user-images.githubusercontent.com/58623315/206685362-fa78505f-4ed4-48f2-9ab8-11aa9cbbe281.png)
+There are two ways of making opportunities. 
 
-
-Or
-
+### 1. Creating an Opportunity Manually
 To access the Opportunity list, go to:
 
 > Home > CRM > Sales Pipeline > Opportunity
@@ -16,23 +12,25 @@ To access the Opportunity list, go to:
 ![20](https://user-images.githubusercontent.com/58623315/206409467-1cee89ed-7ed1-45fb-b76b-73253b260395.png)
 
 
+### Opportunity From Lead
+
+1. You can go to a Lead and select “Opportunity” under **Create** dropdown as shown below.
+ 
+![23](https://user-images.githubusercontent.com/58623315/206685362-fa78505f-4ed4-48f2-9ab8-11aa9cbbe281.png)
+
+
+
 #  **Opportunity Form**
 
 1. Go to the Opportunity list and click on 'Add Opportunity'.
-2. In 'Opportunity From', select Lead if the opportunity is from a lead, select Customer if the opportunity is from a customer
-3. Select Opportunity Type. This includes the broad category of opportunities like Sales, Support, Maintenance, etc.
+2. If the opportunity is from the Lead, select "Lead" in "Opportunity From", and if the opportunity is from Customer select "Customer" in the "Opportunity From" 
 4. Enter the lead classification and sales stage. 
+5. You can also add the financer in the opportunity form (if available), after entering the financer's name, you can add the Finance Type (Leased or financed).
+6. Enter the Information source, Lead Source, Campaign, and Territory in the **More Information** section as shown below.
+
 
 ![24](https://user-images.githubusercontent.com/58623315/206686013-5e241a0a-ea97-4d2f-a192-f76cc52c5e2f.png)
 
-
-5. You can also add the financer in the opportunity form (if available), after entering the financer's name, you can add the Finance Type (Leased or financed). 
-
-![9](https://user-images.githubusercontent.com/58623315/206685516-7a09b0cc-824d-4138-aa32-6aa8de3eabbe.png)
-
-6. Enter the Information source, Lead Source, Campaign, and Territory in the **More Information** section as shown below.
-
-![10](https://user-images.githubusercontent.com/58623315/206685567-cbaf71c7-b2c9-46ef-8c9c-995cb8dea89b.png)
 
 7. You can capture the details of the products/services by adding the item and quantity details in the 'Interested in Items' section.
 
