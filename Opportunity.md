@@ -31,7 +31,7 @@ To access the Opportunity list, go to:
 ![29](https://user-images.githubusercontent.com/58623315/206711267-bcf4eec3-6513-4dc8-926c-f02bac55f5fb.png)
 
 
-7. You can capture the details of the products/services by adding the item and quantity details in the 'Interested in Items' section.
+7. You can capture the details of the vehicle by adding the item and quantity details in the 'Interested in Items' section.
 
 ![31](https://user-images.githubusercontent.com/58623315/206711971-8f305dda-0882-46db-8443-6608fed0848d.png)
 
