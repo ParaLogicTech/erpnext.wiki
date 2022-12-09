@@ -33,11 +33,12 @@ To access the Opportunity list, go to:
 
 7. You can capture the details of the products/services by adding the item and quantity details in the 'Interested in Items' section.
 
-![2](https://user-images.githubusercontent.com/58623315/206683652-e9d93d34-aaad-4c87-b928-c8606bcaf476.png)
+![31](https://user-images.githubusercontent.com/58623315/206711971-8f305dda-0882-46db-8443-6608fed0848d.png)
+
 
 8. Enter other data about the person like previously owned items, feedback, key features you like, and rating about the item as shown below
 
-![26](https://user-images.githubusercontent.com/58623315/206690016-02f96138-acd8-41bf-9c66-57bbfc620f87.png)
+![32](https://user-images.githubusercontent.com/58623315/206712431-cfd0861a-4aa2-4398-b608-7fd446c606df.png)
 
 
 # **Reminders to Follow Up on Opportunities**
