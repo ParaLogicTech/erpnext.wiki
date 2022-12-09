@@ -28,8 +28,7 @@ To access the Opportunity list, go to:
 5. You can also add the financer in the opportunity form (if available), after entering the financer's name, you can add the Finance Type (Leased or financed).
 6. Enter the Information source, Lead Source, Campaign, and Territory in the **More Information** section as shown below.
 
-
-![24](https://user-images.githubusercontent.com/58623315/206686013-5e241a0a-ea97-4d2f-a192-f76cc52c5e2f.png)
+![29](https://user-images.githubusercontent.com/58623315/206711267-bcf4eec3-6513-4dc8-926c-f02bac55f5fb.png)
 
 
 7. You can capture the details of the products/services by adding the item and quantity details in the 'Interested in Items' section.
