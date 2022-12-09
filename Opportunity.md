@@ -40,7 +40,8 @@ To access the Opportunity list, go to:
 
 8. Enter other data about the person like previously owned items, feedback, key features you like, and rating about the item as shown below
 
-![4](https://user-images.githubusercontent.com/58623315/206683877-5e16514f-d77d-408d-a208-4353c1bdc654.png)
+![26](https://user-images.githubusercontent.com/58623315/206690016-02f96138-acd8-41bf-9c66-57bbfc620f87.png)
+
 
 # **Reminders to Follow Up on Opportunities**
 
