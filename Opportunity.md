@@ -5,16 +5,19 @@
 There are two ways of making opportunities. 
 
 ### 1. Creating an Opportunity Manually
-To access the Opportunity list, go to:
+
+Go to the Opportunity list and click on "Add Opportunity"
+
 
 > Home > CRM > Sales Pipeline > Opportunity
 
 ![20](https://user-images.githubusercontent.com/58623315/206409467-1cee89ed-7ed1-45fb-b76b-73253b260395.png)
 
 
+
 ### 2. Opportunity From Lead
 
- You can go to a Lead and select “Opportunity” under **Create** dropdown as shown below.
+From the Opportunity Form select "Opportunity" under Create dropdown as shown below.
  
 ![23](https://user-images.githubusercontent.com/58623315/206685362-fa78505f-4ed4-48f2-9ab8-11aa9cbbe281.png)
 
@@ -23,7 +26,7 @@ To access the Opportunity list, go to:
 #  **Opportunity Form**
 
 1. Go to the Opportunity list and click on 'Add Opportunity'.
-2. If the opportunity is from the Lead, select "Lead" in "Opportunity From", and if the opportunity is from Customer select "Customer" in the "Opportunity From" 
+2. If the opportunity is from the Lead, select "Lead" in "Opportunity From", and if the opportunity is from the Customer select "Customer" in the "Opportunity From" 
 4. Enter the lead classification and sales stage. 
 5. You can also add the financer in the opportunity form (if available), after entering the financer's name, you can add the Finance Type (Leased or financed).
 6. Enter the Information source, Lead Source, Campaign, and Territory in the **More Information** section as shown below.
