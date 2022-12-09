@@ -38,7 +38,7 @@ Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 
 Following are the elements on which the Terms and Conditions are based.
 
-1. The Validity days are based on the day on the day of issuance of the Vehicle Quotation (You can change the days manually in the validity days field)
+1. The Validity days are based on the day on the day of issuance of the Vehicle Quotation (You can change the days manually in the validity days field in Vehicle Quotation)
 2. The Delivery time is based on the Delivery Lead Days which we selected in the quotation, if the Delivery Lead Days are not available then the system fetches the delivery month. In case of unavailability of both Delivery Lead Days and month system add the "Allocated Month" in the Quotation.
 3. The payment details are based on the payment schedule which we selected in the payment terms.
 
