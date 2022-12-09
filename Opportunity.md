@@ -1,4 +1,4 @@
-Opportunity is a qualified lead.
+**Opportunity is a qualified lead**
 
 # **How to Create an Opportunity**
 
@@ -18,7 +18,7 @@ To access the Opportunity list, go to:
 
 #  **Opportunity Form**
 
-1. Go to the Opportunity list and click on 'New'.
+1. Go to the Opportunity list and click on 'Add Opportunity'.
 2. In 'Opportunity From', select Lead if the opportunity is from a lead, select Customer if the opportunity is from a customer
 3. Select Opportunity Type. This includes the broad category of opportunities like Sales, Support, Maintenance, etc.
 4. Enter the lead classification and sales stage. 
