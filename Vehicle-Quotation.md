@@ -36,16 +36,19 @@ Go to the Vehicle Quotation list, and click on "Add Vehicle Quotation".
 
 # Terms and Conditions
 
-Following are the elements on which the Terms and Conditions are based.
-
-1. The Validity days are based on the day on the day of issuance of the Vehicle Quotation (You can change the days manually in the validity days field in Vehicle Quotation)
-2. The Delivery time is based on the Delivery Lead Days which we selected in the quotation, if the Delivery Lead Days are not available then the system fetches the delivery month. In case of unavailability of both Delivery Lead Days and month system add the "Allocated Month" in the Quotation.
-3. The payment details are based on the payment schedule which we selected in the payment terms.
-
-Attaching the screenshot below for the further reference 
-
 ![22](https://user-images.githubusercontent.com/58623315/206655522-5a9a581c-eccd-4b29-8a69-fe97fb2277e8.png)
 
+**Terms and Conditions Template**
+
+The Terms and Conditions can be set by selecting the "Terms and Conditions Template" which will determine the terms based on the following:
+
+1. The Validity clause is based on the "Validity Days" field.
+2. The Delivery clause is based on either "Delivery Lead Time (In Days)", if the Delivery Lead Time is not available then the system will show the "Delivery Month". In case of unavailability of both Delivery Lead Time and Delivery Month, the system will show "Allocated Month".
+3. The Partial Booking Amount is determined by the payment schedule determined for each Variant/Model.
+
+**Manually Editing Terms and Conditions**
+
+To manually edit the Terms and Conditions, you can remove the "Terms and Conditions Template" and then make changes accordingly.
 
 #  Vehicle Quotation Status
 
