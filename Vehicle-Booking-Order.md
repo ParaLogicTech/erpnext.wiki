@@ -6,7 +6,7 @@ There are 3 ways to create a Vehicle Booking Order
 
 # Converting a Lead to Customer
 
-There are 3 ways to convert a Lead to Customer
+In order to create a Vehicle Booking Order against a Vehicle Quotation or an Opportunity, a Lead must first be converted to a Customer. There are 3 ways to convert a Lead to Customer:
 
 1. From Vehicle Quotation
 2. From Opportunity
