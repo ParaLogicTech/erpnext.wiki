@@ -13,7 +13,11 @@ In order to create a Vehicle Booking Order against a Vehicle Quotation or an Opp
 3. From Lead Form
 
 
-![37](https://user-images.githubusercontent.com/58623315/207528285-a521426e-081d-4514-89e1-7317211c9039.png)
+# **From Lead Form**
+
+Click on the top-right option of the **Create** drop-down button in the Lead form and select the Customer as shown below.
+
+![36](https://user-images.githubusercontent.com/58623315/207528812-ec60fa98-5e63-474f-aa55-3d0e7375f9be.png)
 
 
 # **From Vehicle Quotation**
