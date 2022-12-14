@@ -1,1 +1,10 @@
 Welcome to the erpnext wiki!
+
+# **Links**
+
+Please find the following links to the all documents 
+
+Lead: https://github.com/ParaLogicTech/erpnext/wiki/Lead
+Opportunity: https://github.com/ParaLogicTech/erpnext/wiki/Opportunity
+Vehicle Quotation: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Quotation
+Vehicle Booking Order: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Booking-Order
