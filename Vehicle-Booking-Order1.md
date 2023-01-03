@@ -53,3 +53,11 @@ In case we are making Vehicle Booking Order direct from the Vehicle Module. Foll
 2. Customer and Vehicle Details already filled up from the Vehicle Booking Order
 3. Add Broker, Transporter, Receiver Contact, Transport Receipt No (Bilty) in Received by section as shown below
 4. Add Delivery details as shown below
+
+# To Deliver Invoice 
+1. Select Deliver Invoice Button at the top of VBO, Vehicle Invoice Delivery form will appear
+2. Customer and Vehicle Details already filled from the VBO.
+3. Add Reciever contact and delivery details as shown below
+4. Check mark all the documents recieved by the customer at the delivery time in the "Docuement Section"
+5. Save and submit the form.
+6. Now the Vehicle Booking Order is Completed.
