@@ -30,10 +30,20 @@ In case we are making Vehicle Booking Order direct from the Vehicle Module. Foll
 1. Once we recieved the complete payment, we allocate the vehicle to the customer by clicking the Select Allocation button on top right. 
 2. By clicking the button, a floating window will appear, in which we Allocate the Vehicle. If no Vehicle is allocate to the specific month, we click on "Create a New Vehicle Alloction"
 3. A Floating window appear on the screen once we click, Where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. 
-4. After filling out the all details we save the details and a vehicle allocate to the VBO.
+4. After filling out the all details we save the details and a vehicle allocate to the VBO. Then we click on Create a New Vehicle, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
 5. Now our VBO status is "To Recieve Vehicle"
 
-# To Recieve Vehicle 
-1. click on Select Vehicle (Unit), A Floating window will appear
-2. Then we click on Create a New Vehicle, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
 
+# To Recieve Vehicle 
+1. click on Recieve Vehicle button on the top right of VBO. 
+2. "New Vehicle Receipt" Form will apear on the screen 
+3. Supplier, Customer and Vehicle details already filled from the VBO
+4. Add the Transporter details like Transporter, Driver and Bilty Number as show below
+5. Add the Readings & Checklist details as shown below
+
+# To Receive Invocie 
+1. Click on the button named Recieve Inovice at the top of VBO. 
+2. New Vehicle Invoice form appear on the screen.
+3. Supplier, Vehicle Booking Order, Received Date and other details already filled from the VBO.
+4. Add the Invoice Number, Invoice date and then save and submit the form as shown below 
+5. Now the VBO status is To Deliver Vehicle
