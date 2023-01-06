@@ -43,7 +43,6 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![12](https://user-images.githubusercontent.com/58623315/211006361-9d1088e1-e4d3-4c82-9e6b-bead0d0ef8a5.jpg)
 
-
 11. Add the Sales Person name in the Sales Team Table 
 
 ![13](https://user-images.githubusercontent.com/58623315/211007106-7fa3faff-6cdf-4b54-a1a3-81f6a7d237f7.jpg)
@@ -52,57 +51,57 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
 
-13. After filling out all the details, we save and submit the VBO by clicking the submit button on the top right. Now the status of the VBO is now "To Receive Payment" and Vehicle Booking Order Number has been generated. 
+13. After filling out all the details, we save and submit the Vehicle Booking Order by clicking the submit button on the top right. Now the status of the Vehicle Booking Order is now "To Receive Payment" and **Vehicle Booking Order Number** has been generated. Also a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery status. 
+
+![15 (1)](https://user-images.githubusercontent.com/58623315/211014408-c828cafd-0bf6-4300-a399-e6ac43c455db.jpg)
 
 
-14. A Dashboard is now showing on the top of VBO, where we can easily track down the Payment and Delivery status. 
-
-
-
-
-
-
-
-# Payments (To Recieve Payments)
+# **Payments (To Recieve Payments)**
 1. Once we received payment from the customer, click on the Payments button the on top and select Customer Payment as shown below.
+
+![16](https://user-images.githubusercontent.com/58623315/211015530-abe0c6c7-472c-41ca-a4a1-ed287c5f508a.jpg)
+
+
 2. After clicking on the Customer Payment, a new document "New Vehicle Booking Payment" open up.
-3. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will fetched from the VBO.
+
+
+3. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will fetched from the Vehicle Booking Order.
 4. In the Instrument Table, we need to add the details of Type (Payment Method), Date, Instrument Number, Bank Name and the total amount Customer Paid as shown below. 
 5. After submitting the Payment form, we made the deposit slip by click the top right button named, Create Deposit.
 6. In deposit form, all the relevant field will be filled by the New Vehicle Booking Payment's form and we need to fill the Deposit Slip Number and Deposit type (NCS or direct deposit as shown below. 
-7. Once we done with the Payment step our VBO status will be "To Assign Allocation"
+7. Once we done with the Payment step our Vehicle Booking Order status will be "To Assign Allocation"
 
 # To Assign Allocation
 1. Once we received the complete payment, we allocate the vehicle to the customer by clicking the Select Allocation button on top right. 
 2. By clicking the button, a floating window will appear, in which we Allocate the Vehicle. If no Vehicle is allocate to the specific month, we click on "Create a New Vehicle Allocation"
 3. A Floating window appear on the screen once we click, Where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. 
-4. After filling out the all details we save the details and a vehicle allocate to the VBO. Then we click on Create a New Vehicle, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
-5. Now our VBO status is "To Receive Vehicle"
+4. After filling out the all details we save the details and a vehicle allocate to the Vehicle Booking Order. Then we click on Create a New Vehicle, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
+5. Now our Vehicle Booking Order status is "To Receive Vehicle"
 
 
 # To Receive Vehicle 
-1. click on Receive Vehicle button on the top right of VBO. 
+1. click on Receive Vehicle button on the top right of Vehicle Booking Order. 
 2. "New Vehicle Receipt" Form will appear on the screen 
-3. Supplier, Customer and Vehicle details already filled from the VBO
+3. Supplier, Customer and Vehicle details already filled from the Vehicle Booking Order
 4. Add the Transporter details like Transporter, Driver and Bilty Number as show below
 5. Add the Readings & Checklist details as shown below
 
 # To Receive Invoice 
-1. Click on the button named Receive Invoice at the top of VBO. 
+1. Click on the button named Receive Invoice at the top of Vehicle Booking Order. 
 2. New Vehicle Invoice form appear on the screen.
-3. Supplier, Vehicle Booking Order, Received Date and other details already filled from the VBO.
+3. Supplier, Vehicle Booking Order, Received Date and other details already filled from the Vehicle Booking Order.
 4. Add the Invoice Number, Invoice date and then save and submit the form as shown below 
-5. Now the VBO status is To Deliver Vehicle
+5. Now the Vehicle Booking Order status is To Deliver Vehicle
 
 # To Deliver Vehicle 
-1. Click on Deliver Vehicle button the top of VBO, New Vehicle Delivery form open ups.
+1. Click on Deliver Vehicle button the top of Vehicle Booking Order, New Vehicle Delivery form open ups.
 2. Customer and Vehicle Details already filled up from the Vehicle Booking Order
 3. Add Broker, Transporter, Receiver Contact, Transport Receipt No (Bilty) in Received by section as shown below
 4. Add Delivery details as shown below
 
 # To Deliver Invoice 
-1. Select Deliver Invoice Button at the top of VBO, Vehicle Invoice Delivery form will appear
-2. Customer and Vehicle Details already filled from the VBO.
+1. Select Deliver Invoice Button at the top of Vehicle Booking Order, Vehicle Invoice Delivery form will appear
+2. Customer and Vehicle Details already filled from the Vehicle Booking Order.
 3. Add Receiver contact and delivery details as shown below
 4. Check mark all the documents receiver by the customer at the delivery time in the "Document Section"
 5. Save and submit the form.
