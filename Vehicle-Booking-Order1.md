@@ -4,7 +4,7 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![2](https://user-images.githubusercontent.com/58623315/210959449-1ab94fd9-403c-487b-aa1e-3a5a91e3253f.jpg)
 
-2. Press the Add New Vehicle Booking Order button on the top right.
+2. Press the Add Vehicle Booking Order button on the top right.
 
 ![3](https://user-images.githubusercontent.com/58623315/210959337-407b225e-c7c5-4618-96b2-62f8430ec03e.jpg)
 
@@ -15,37 +15,47 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 4. If the customer is new then we make the customer first. For new Customer, we click on create a new Customer. 
 
+![4](https://user-images.githubusercontent.com/58623315/210971381-e18c7acb-76a2-49f0-8709-da42c8c96a8b.jpg)
+
 
 5. A floating bar shown up on the screen where you can fill out the Customer details like Customer Type, Full Name, Customer Reference (If any), Customer Group along with the Customer Address & Contact details. Also add the customer CNIC, NTN (if Customer is Organization) and Tax Filer Status. 
 
+![5](https://user-images.githubusercontent.com/58623315/210972109-8ad9f619-769d-402e-8e13-63e1f8e4c1ee.jpg)
  
-2. Add Financier and Financed Type along with the booking Details (Booking Date & Number).
+6. Add Financier and Financed Type (If applicable), along with the booking Details (Booking Date & Number).
 
- 
-4. Fill the Vehicle details by adding the Vehicle Item, Color (1st & 2nd Priority) and Vehicle Unit (If available)
-
-
-5. Set Delivery Period in Delivery Details 
-
-
-6. Vehicle Price is automatically filled out once we selected the vehicle variant.
+![6](https://user-images.githubusercontent.com/58623315/210973923-5748e4b7-c563-4e6c-90d3-bb1bd50c10ae.jpg)
 
  
-7. Payment Schedule is set by Default, but if we wants to change the payment schedule we can select the Schedule by drag down options as shown below
+7. Fill the Vehicle details by adding the Vehicle Item, Color (1st & 2nd Priority) and Vehicle Unit (If available). 
+
+![7](https://user-images.githubusercontent.com/58623315/210975821-66bed332-7f37-4719-b601-8312744960d1.jpg)
+
+8. Add Delivery Details information as shown below. 
+
+![8 (1)](https://user-images.githubusercontent.com/58623315/210978145-f83ef22a-35bf-40d3-ab65-e8069e1b29fd.jpg)
+
+9. Vehicle Price is automatically filled out once we selected the vehicle variant.
+
+![9](https://user-images.githubusercontent.com/58623315/210987436-925e57b0-1a67-44f1-93fa-37020daebf5a.jpg)
+
+10. Payment Schedule is set by Default, but if we wants to change the payment schedule we can select the Schedule by drag down options as shown below
+
+![12](https://user-images.githubusercontent.com/58623315/211006361-9d1088e1-e4d3-4c82-9e6b-bead0d0ef8a5.jpg)
 
 
-8. Add the Sales Person name in the Sales Team Table 
+11. Add the Sales Person name in the Sales Team Table 
 
-9. The Terms and Conditions can be set by selecting the "Terms and Conditions Template as shown below 
+![13](https://user-images.githubusercontent.com/58623315/211007106-7fa3faff-6cdf-4b54-a1a3-81f6a7d237f7.jpg)
+
+12. The Terms and Conditions can be set by selecting the "Terms and Conditions Template as shown below 
+
+![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
+
+13. After filling out all the details, we save and submit the VBO by clicking the submit button on the top right. Now the status of the VBO is now "To Receive Payment" and Vehicle Booking Order Number has been generated. 
 
 
-10. After filling out all the details, we save and submit the VBO by clicking the submit button on the top right.
-
-
-11. After submitting the form, the status of the VBO is now "To Receive Payment" and Vehicle Booking Order Number has been generated. 
-
-
-12. A Dashboard is now showing on the top of VBO, where we can easily track down the Payment and Delivery status. 
+14. A Dashboard is now showing on the top of VBO, where we can easily track down the Payment and Delivery status. 
 
 
 
