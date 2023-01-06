@@ -1,21 +1,57 @@
-# Vehicle Booking Order Form 
-1. If we make Vehicle Booking Order from Lead, Opportunity or Vehicle Quotation, all the main details will be fetched for these documents. 
-2. We only need to add the delivery month (Month in which vehicle will be delivered).
+In case we are making Vehicle Booking Order Manually. We need to follow these steps.
 
-In case we are making Vehicle Booking Order direct from the Vehicle Module. Following are the steps:
+1. Click on the Vehicle Booking Order in the Vehicle Module.
 
-1. Select Customer (User), if the customer is new then we make the customer first. For new Customer, we click on create a new Customer. A floating bar shown up on the screen where you can fill out the Customer details like Customer Type, Full Name, Customer Reference (If any), Customer Group along with the Customer Address & Contact details. Also add the customer CNIC, NTN (if Customer is Organization) and Tax Filer Status.  
+![2](https://user-images.githubusercontent.com/58623315/210959449-1ab94fd9-403c-487b-aa1e-3a5a91e3253f.jpg)
+
+2. Press the Add New Vehicle Booking Order button on the top right.
+
+![3](https://user-images.githubusercontent.com/58623315/210959337-407b225e-c7c5-4618-96b2-62f8430ec03e.jpg)
+
+3. Select Customer (User). Customer Details like Address and Contact number will be auto filled from the customer Data as shown below.
+
+![1](https://user-images.githubusercontent.com/58623315/210969655-9ec3887c-6173-4fdc-be94-b514e63f3c67.jpg)
+
+
+4. If the customer is new then we make the customer first. For new Customer, we click on create a new Customer. 
+
+
+5. A floating bar shown up on the screen where you can fill out the Customer details like Customer Type, Full Name, Customer Reference (If any), Customer Group along with the Customer Address & Contact details. Also add the customer CNIC, NTN (if Customer is Organization) and Tax Filer Status. 
+
+ 
 2. Add Financier and Financed Type along with the booking Details (Booking Date & Number).
-3. Customer Details like Address and Contact number will be auto filled from the customer Data as shown below. 
+
+ 
 4. Fill the Vehicle details by adding the Vehicle Item, Color (1st & 2nd Priority) and Vehicle Unit (If available)
+
+
 5. Set Delivery Period in Delivery Details 
-6. Vehicle Price is automatically filled out once we selected the vehicle variant 
-7. Payment Schedule is filled by Default, but if we wants to change the payment schedule we can select the Schedule by drag down options as shown below
+
+
+6. Vehicle Price is automatically filled out once we selected the vehicle variant.
+
+ 
+7. Payment Schedule is set by Default, but if we wants to change the payment schedule we can select the Schedule by drag down options as shown below
+
+
 8. Add the Sales Person name in the Sales Team Table 
+
 9. The Terms and Conditions can be set by selecting the "Terms and Conditions Template as shown below 
+
+
 10. After filling out all the details, we save and submit the VBO by clicking the submit button on the top right.
+
+
 11. After submitting the form, the status of the VBO is now "To Receive Payment" and Vehicle Booking Order Number has been generated. 
+
+
 12. A Dashboard is now showing on the top of VBO, where we can easily track down the Payment and Delivery status. 
+
+
+
+
+
+
 
 # Payments (To Recieve Payments)
 1. Once we received payment from the customer, click on the Payments button the on top and select Customer Payment as shown below.
