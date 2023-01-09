@@ -59,16 +59,23 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 # **Payments (To Recieve Payments)**
 1. Once we received payment from the customer, click on the Payments button the on top and select Customer Payment as shown below.
 
-![16](https://user-images.githubusercontent.com/58623315/211015530-abe0c6c7-472c-41ca-a4a1-ed287c5f508a.jpg)
+![18](https://user-images.githubusercontent.com/58623315/211259105-d13758d6-684e-4a40-af77-b29488ae241e.jpg)
 
+2. After clicking on the Customer Payment, a new document "New Vehicle Booking Payment" open up. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will fetched from the Vehicle Booking Order.
 
-2. After clicking on the Customer Payment, a new document "New Vehicle Booking Payment" open up.
+![19](https://user-images.githubusercontent.com/58623315/211259483-40bc18af-0ed7-43be-9951-77b4439dfb91.jpg)
 
-
-3. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will fetched from the Vehicle Booking Order.
 4. In the Instrument Table, we need to add the details of Type (Payment Method), Date, Instrument Number, Bank Name and the total amount Customer Paid as shown below. 
+
+![21](https://user-images.githubusercontent.com/58623315/211260854-eaa92b33-03cc-4156-aa95-a66dbe0fd514.jpg)
+
+
 5. After submitting the Payment form, we made the deposit slip by click the top right button named, Create Deposit.
-6. In deposit form, all the relevant field will be filled by the New Vehicle Booking Payment's form and we need to fill the Deposit Slip Number and Deposit type (NCS or direct deposit as shown below. 
+
+
+6. In deposit form, all the relevant field will be filled by the New Vehicle Booking Payment's form and we need to fill the Deposit Slip Number and Deposit type (NCS or direct deposit) as shown below. 
+
+
 7. Once we done with the Payment step our Vehicle Booking Order status will be "To Assign Allocation"
 
 # To Assign Allocation
