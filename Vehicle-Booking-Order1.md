@@ -69,20 +69,28 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![21](https://user-images.githubusercontent.com/58623315/211260854-eaa92b33-03cc-4156-aa95-a66dbe0fd514.jpg)
 
-
 5. After submitting the Payment form, we made the deposit slip by click the top right button named, Create Deposit.
 
+![22](https://user-images.githubusercontent.com/58623315/211262510-54efd34c-db2f-48b7-ba1f-7e112e2eb31d.jpg)
 
 6. In deposit form, all the relevant field will be filled by the New Vehicle Booking Payment's form and we need to fill the Deposit Slip Number and Deposit type (NCS or direct deposit) as shown below. 
 
+![23](https://user-images.githubusercontent.com/58623315/211263950-eecfb86a-92cc-4858-82a3-2a0df47b2b7d.jpg)
 
 7. Once we done with the Payment step our Vehicle Booking Order status will be "To Assign Allocation"
 
+![24](https://user-images.githubusercontent.com/58623315/211264420-c7493a9c-0daa-4a55-b88e-ab346aeb37a3.jpg)
+
 # To Assign Allocation
+
 1. Once we received the complete payment, we allocate the vehicle to the customer by clicking the Select Allocation button on top right. 
+
 2. By clicking the button, a floating window will appear, in which we Allocate the Vehicle. If no Vehicle is allocate to the specific month, we click on "Create a New Vehicle Allocation"
+
 3. A Floating window appear on the screen once we click, Where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. 
+
 4. After filling out the all details we save the details and a vehicle allocate to the Vehicle Booking Order. Then we click on Create a New Vehicle, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
+
 5. Now our Vehicle Booking Order status is "To Receive Vehicle"
 
 
