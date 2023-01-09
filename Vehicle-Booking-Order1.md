@@ -4,7 +4,7 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![2](https://user-images.githubusercontent.com/58623315/210959449-1ab94fd9-403c-487b-aa1e-3a5a91e3253f.jpg)
 
-2. Press the Add Vehicle Booking Order button on the top right.
+2. Press the **Add Vehicle Booking Order** button on the top right.
 
 ![3](https://user-images.githubusercontent.com/58623315/210959337-407b225e-c7c5-4618-96b2-62f8430ec03e.jpg)
 
@@ -13,12 +13,12 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 ![1](https://user-images.githubusercontent.com/58623315/210969655-9ec3887c-6173-4fdc-be94-b514e63f3c67.jpg)
 
 
-4. If the customer is new then we make the customer first. For new Customer, we click on create a new Customer. 
+4. If the customer is new then we make the customer first. For new Customer, we click on **Create a New Customer**. 
 
 ![4](https://user-images.githubusercontent.com/58623315/210971381-e18c7acb-76a2-49f0-8709-da42c8c96a8b.jpg)
 
 
-5. A floating bar shown up on the screen where you can fill out the Customer details like Customer Type, Full Name, Customer Reference (If any), Customer Group along with the Customer Address & Contact details. Also add the customer CNIC, NTN (if Customer is Organization) and Tax Filer Status. 
+5. A floating bar shown up on the screen where you can fill out the Customer details like Customer Type, Full Name, Customer Reference (If any), Customer Group along with the Customer Address & Contact Details. Also add the Customer's CNIC, NTN (if Customer is Organization) and Tax Filer Status. 
 
 ![5](https://user-images.githubusercontent.com/58623315/210972109-8ad9f619-769d-402e-8e13-63e1f8e4c1ee.jpg)
  
@@ -31,11 +31,11 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![7](https://user-images.githubusercontent.com/58623315/210975821-66bed332-7f37-4719-b601-8312744960d1.jpg)
 
-8. Add Delivery Details information as shown below. 
+8. Add Delivery Details Information as shown below. 
 
 ![8 (1)](https://user-images.githubusercontent.com/58623315/210978145-f83ef22a-35bf-40d3-ab65-e8069e1b29fd.jpg)
 
-9. Vehicle Price is automatically filled out once we selected the vehicle variant.
+9. Vehicle Price is automatically filled out once we selected the Vehicle Variant.
 
 ![9](https://user-images.githubusercontent.com/58623315/210987436-925e57b0-1a67-44f1-93fa-37020daebf5a.jpg)
 
@@ -51,17 +51,18 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
 
-13. After filling out all the details, we save and submit the Vehicle Booking Order by clicking the submit button on the top right. Now the status of the Vehicle Booking Order is now "To Receive Payment" and **Vehicle Booking Order Number** has been generated. Also a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery status. 
+13. After filling out all the details, we save and submit the Vehicle Booking Order by clicking the submit button on the top right. Now the status of the Vehicle Booking Order is **To Receive Payment** and **Vehicle Booking Order Number** has been generated. Also a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery status. 
 
 ![15 (1)](https://user-images.githubusercontent.com/58623315/211014408-c828cafd-0bf6-4300-a399-e6ac43c455db.jpg)
 
 
 # **Payments (To Recieve Payments)**
-1. Once we received payment from the customer, click on the Payments button the on top and select Customer Payment as shown below.
+
+1. Once we received payment from the customer, click on the **Payments** button the on top and select Customer Payment as shown below.
 
 ![18](https://user-images.githubusercontent.com/58623315/211259105-d13758d6-684e-4a40-af77-b29488ae241e.jpg)
 
-2. After clicking on the Customer Payment, a new document "New Vehicle Booking Payment" open up. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will fetched from the Vehicle Booking Order.
+2. After clicking on the Customer Payment, a new document **New Vehicle Booking Payment** open. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will fetched from the Vehicle Booking Order.
 
 ![19](https://user-images.githubusercontent.com/58623315/211259483-40bc18af-0ed7-43be-9951-77b4439dfb91.jpg)
 
@@ -77,30 +78,30 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![23](https://user-images.githubusercontent.com/58623315/211263950-eecfb86a-92cc-4858-82a3-2a0df47b2b7d.jpg)
 
-7. Once we done with the Payment step our Vehicle Booking Order status will be "To Assign Allocation"
+7. Now Vehicle Booking Order status is **To Assign Allocation**
 
 ![24](https://user-images.githubusercontent.com/58623315/211264420-c7493a9c-0daa-4a55-b88e-ab346aeb37a3.jpg)
 
 
 # To Assign Allocation
 
-1. Once we received the complete payment, we allocate the vehicle to the customer by clicking the Select Allocation button on top right. 
+1. Once we received the complete payment, we allocate the vehicle to the customer by clicking the **Select Allocation** button on top right. 
 
 ![25](https://user-images.githubusercontent.com/58623315/211265137-b39c7d4c-b4d5-485b-aa30-115002a0444f.jpg)
 
-2. By clicking the button, a floating window will appear, in which we Allocate the Vehicle. If no Vehicle is allocate to the specific month, we click on "Create a New Vehicle Allocation"
+2. By clicking the button, a floating window will appear, in which we Allocate the Vehicle. If no Vehicle is allocate to the specific month, we click on **Create a New Vehicle Allocation**
 
 ![26](https://user-images.githubusercontent.com/58623315/211265725-0b72af0f-cb26-49cb-bf17-0ae1a94f1306.jpg)
 
-3. A Floating window appear on the screen once we click, Where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. 
+3. A Floating window appear on the screen once we click, Where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. Then save and submit.
 
 ![27](https://user-images.githubusercontent.com/58623315/211266054-3d4ed71e-b39c-479f-b645-e9e7eca45d04.jpg)
 
-4. Click on Create a New Vehicle, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
+4. Click on **Create a New Vehicle**, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
 
 ![27 (1)](https://user-images.githubusercontent.com/58623315/211267395-ddb4b330-a9d8-49a4-80a4-079eac3389f9.jpg)
 
-5. Now our Vehicle Booking Order status is "To Receive Vehicle"
+5. Now our Vehicle Booking Order status is **To Receive Vehicle**
 
 ![29](https://user-images.githubusercontent.com/58623315/211283861-ce143262-ec90-4b3a-831d-0a8b6a16ebab.jpg)
 
@@ -111,27 +112,26 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![30](https://user-images.githubusercontent.com/58623315/211284239-9e160aaf-61eb-4acb-9410-85c36c01f59d.jpg)
 
-2. "New Vehicle Receipt" Form will appear on the screen 
+2. **New Vehicle Receipt** Form will appear on the screen 
 
 ![31](https://user-images.githubusercontent.com/58623315/211284847-a8ba1e50-ea86-491f-8516-267bb19e5064.jpg)
 
-3. Supplier, Customer and Vehicle details already filled from the Vehicle Booking Order
-4. Add the Transporter details like Transporter, Driver and Bilty Number as show below
+3. Supplier, Customer and Vehicle details already filled from the Vehicle Booking Order. Add the Transporter details like Transporter, Driver and Bilty Number as show below.
 
 ![32](https://user-images.githubusercontent.com/58623315/211286750-89eefa78-070e-4ca6-b54c-ac05db47f42f.jpg)
 
-5. Add the Readings & Checklist details as shown below
+4. Add the Readings & Checklist details as shown below
 
 ![33](https://user-images.githubusercontent.com/58623315/211286797-6973b4de-84c2-473f-9006-31afef017038.jpg)
 
-6. Now the status of Vehicle Booking Order is **Receive Invoice** 
+5. Now the status of Vehicle Booking Order is **Receive Invoice** 
 
 ![35](https://user-images.githubusercontent.com/58623315/211288852-c9a035cc-f939-4444-aac0-334ea856ea80.jpg)
 
 
 # To Receive Invoice 
 
-1. Click on the button named Receive Invoice at the top of Vehicle Booking Order. 
+1. Click on the button named **Receive Invoice** at the top of Vehicle Booking Order. 
 
 ![36](https://user-images.githubusercontent.com/58623315/211289696-0e8a9f5e-6dff-4b17-a4cd-a0c784b44a76.jpg)
 
@@ -141,18 +141,34 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 3. Add the Invoice Number, Invoice date and then save and submit the form as shown below 
 
+![41](https://user-images.githubusercontent.com/58623315/211293251-c8b272d2-4744-427e-b452-2b19b2864a3a.jpg)
 
-4. Now the Vehicle Booking Order status is To Deliver Vehicle
+4. Now the Vehicle Booking Order status is **To Deliver Vehicle**
+
+![42](https://user-images.githubusercontent.com/58623315/211293573-43288670-b5c7-4f47-9db3-795bcc47e3ce.jpg)
+
 
 # To Deliver Vehicle 
+
 1. Click on Deliver Vehicle button the top of Vehicle Booking Order, New Vehicle Delivery form open ups.
-2. Customer and Vehicle Details already filled up from the Vehicle Booking Order
-3. Add Broker, Transporter, Receiver Contact, Transport Receipt No (Bilty) in Received by section as shown below
-4. Add Delivery details as shown below
+
+![43](https://user-images.githubusercontent.com/58623315/211293886-7cd0f534-ac58-47b8-b56e-78e75c696bf7.jpg)
+
+2. Customer and Vehicle Details already filled up from the Vehicle Booking Order. Add Broker, Transporter, Receiver Contact, Transport Receipt No (Bilty) in Received by section as shown below
+
+![46](https://user-images.githubusercontent.com/58623315/211295482-94525b0e-ef35-4b78-8ab4-63c35863fdd4.jpg)
+
+3. Add Delivery details as shown below
+
+![45](https://user-images.githubusercontent.com/58623315/211295126-92e6d7bd-114c-4355-9b5b-194e954f2b74.jpg)
+
+4. Vehicle Booking Status is **To Deliver Invoice**
+
 
 # To Deliver Invoice 
-1. Select Deliver Invoice Button at the top of Vehicle Booking Order, Vehicle Invoice Delivery form will appear
-2. Customer and Vehicle Details already filled from the Vehicle Booking Order.
-3. Add Receiver contact and delivery details as shown below
-4. Check mark all the documents receive by the customer at the delivery time in the "Document Section"
-5. Save and submit the form. Vehicle Booking Order is Completed.
+
+1. Select Deliver Invoice Button at the top of Vehicle Booking Order, Vehicle Invoice Delivery form will appear.
+
+2. Customer and Vehicle Details already filled from the Vehicle Booking Order. Add Receiver contact and delivery details as shown below
+3. Check mark all the documents receive by the customer at the delivery time in the "Document Section"
+4. Save and submit the form. Vehicle Booking Order is Completed.
