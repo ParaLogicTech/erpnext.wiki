@@ -81,15 +81,24 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 ![24](https://user-images.githubusercontent.com/58623315/211264420-c7493a9c-0daa-4a55-b88e-ab346aeb37a3.jpg)
 
+
 # To Assign Allocation
 
 1. Once we received the complete payment, we allocate the vehicle to the customer by clicking the Select Allocation button on top right. 
 
+![25](https://user-images.githubusercontent.com/58623315/211265137-b39c7d4c-b4d5-485b-aa30-115002a0444f.jpg)
+
 2. By clicking the button, a floating window will appear, in which we Allocate the Vehicle. If no Vehicle is allocate to the specific month, we click on "Create a New Vehicle Allocation"
+
+![26](https://user-images.githubusercontent.com/58623315/211265725-0b72af0f-cb26-49cb-bf17-0ae1a94f1306.jpg)
 
 3. A Floating window appear on the screen once we click, Where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. 
 
-4. After filling out the all details we save the details and a vehicle allocate to the Vehicle Booking Order. Then we click on Create a New Vehicle, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
+![27](https://user-images.githubusercontent.com/58623315/211266054-3d4ed71e-b39c-479f-b645-e9e7eca45d04.jpg)
+
+4. Click on Create a New Vehicle, another floating window is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
+
+![27 (1)](https://user-images.githubusercontent.com/58623315/211267395-ddb4b330-a9d8-49a4-80a4-079eac3389f9.jpg)
 
 5. Now our Vehicle Booking Order status is "To Receive Vehicle"
 
