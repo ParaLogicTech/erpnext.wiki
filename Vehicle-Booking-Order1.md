@@ -102,20 +102,47 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 
 5. Now our Vehicle Booking Order status is "To Receive Vehicle"
 
+![29](https://user-images.githubusercontent.com/58623315/211283861-ce143262-ec90-4b3a-831d-0a8b6a16ebab.jpg)
+
 
 # To Receive Vehicle 
-1. click on Receive Vehicle button on the top right of Vehicle Booking Order. 
+
+1. click on **Receive Vehicle** button on the top right of Vehicle Booking Order. 
+
+![30](https://user-images.githubusercontent.com/58623315/211284239-9e160aaf-61eb-4acb-9410-85c36c01f59d.jpg)
+
 2. "New Vehicle Receipt" Form will appear on the screen 
+
+![31](https://user-images.githubusercontent.com/58623315/211284847-a8ba1e50-ea86-491f-8516-267bb19e5064.jpg)
+
 3. Supplier, Customer and Vehicle details already filled from the Vehicle Booking Order
 4. Add the Transporter details like Transporter, Driver and Bilty Number as show below
+
+![32](https://user-images.githubusercontent.com/58623315/211286750-89eefa78-070e-4ca6-b54c-ac05db47f42f.jpg)
+
 5. Add the Readings & Checklist details as shown below
 
+![33](https://user-images.githubusercontent.com/58623315/211286797-6973b4de-84c2-473f-9006-31afef017038.jpg)
+
+6. Now the status of Vehicle Booking Order is **Receive Invoice** 
+
+![35](https://user-images.githubusercontent.com/58623315/211288852-c9a035cc-f939-4444-aac0-334ea856ea80.jpg)
+
+
 # To Receive Invoice 
+
 1. Click on the button named Receive Invoice at the top of Vehicle Booking Order. 
-2. New Vehicle Invoice form appear on the screen.
-3. Supplier, Vehicle Booking Order, Received Date and other details already filled from the Vehicle Booking Order.
-4. Add the Invoice Number, Invoice date and then save and submit the form as shown below 
-5. Now the Vehicle Booking Order status is To Deliver Vehicle
+
+![36](https://user-images.githubusercontent.com/58623315/211289696-0e8a9f5e-6dff-4b17-a4cd-a0c784b44a76.jpg)
+
+2. New Vehicle Invoice form appear on the screen. Supplier, Vehicle Booking Order, Received Date and other details already filled from the Vehicle Booking Order.
+
+![37](https://user-images.githubusercontent.com/58623315/211290374-ef5373e3-431b-4a37-87d2-4a94671a1a53.jpg)
+
+3. Add the Invoice Number, Invoice date and then save and submit the form as shown below 
+
+
+4. Now the Vehicle Booking Order status is To Deliver Vehicle
 
 # To Deliver Vehicle 
 1. Click on Deliver Vehicle button the top of Vehicle Booking Order, New Vehicle Delivery form open ups.
@@ -127,6 +154,5 @@ In case we are making Vehicle Booking Order Manually. We need to follow these st
 1. Select Deliver Invoice Button at the top of Vehicle Booking Order, Vehicle Invoice Delivery form will appear
 2. Customer and Vehicle Details already filled from the Vehicle Booking Order.
 3. Add Receiver contact and delivery details as shown below
-4. Check mark all the documents receiver by the customer at the delivery time in the "Document Section"
-5. Save and submit the form.
-6. Now the Vehicle Booking Order is Completed.
+4. Check mark all the documents receive by the customer at the delivery time in the "Document Section"
+5. Save and submit the form. Vehicle Booking Order is Completed.
