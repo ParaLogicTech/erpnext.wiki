@@ -4,8 +4,11 @@
 
 ## 1. Request PDI from Vehicle Booking Order
 
-1. Go to the Vehicle Booking Order and click on the VBO which is completed as shown below.
-2. Click on service button at the top right. Click on the request PDI. Now the Status of PDI is changed to the requested in the Stats.
+> Home > Vehicle > Vehicle Booking Order 
+
+
+1. Click on the VBO which status is completed as shown below.
+2. Click on service button at the top right. Click on the request PDI. Now the Status of PDI is change to the **Requested** in the Stats.
 3. Again click on the service button and select Create Repair Order option.
 4. A new form appear on the screen named as New Repair Order.
 5. Customer and Vehicle details already filled from the VBO.
@@ -18,4 +21,4 @@
 12. Add check list item as shown below
 13. Add the feedback of the Service After we done with the Service.
 
-
+> Home > Vehicle > Repair Order 
