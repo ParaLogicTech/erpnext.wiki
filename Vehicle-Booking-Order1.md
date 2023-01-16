@@ -13,12 +13,12 @@
 ![1](https://user-images.githubusercontent.com/58623315/210969655-9ec3887c-6173-4fdc-be94-b514e63f3c67.jpg)
 
 
-4. If the customer is new then we make the customer first. For new Customer, we click on **"Create a New Customer"**. 
+4. If the customer is new, then we make the customer first. For new Customers,, we click on **"Create a New Customer"**. 
 
 ![4](https://user-images.githubusercontent.com/58623315/210971381-e18c7acb-76a2-49f0-8709-da42c8c96a8b.jpg)
 
 
-5. A quick entry form shown up on the screen where you can fill out the Customer details like Customer Type, Full Name, Customer Reference (If any), Customer Group along with the Customer Address & Contact Details. Also add the Customer's CNIC, NTN (if Customer is Organization) and Tax Filer Status. 
+5. A quick entry form appears on the screen, where you can enter customer information such as Customer Type, Full Name, Customer Reference (if any), Customer Group, as well as Customer Address and Contact Details. Also add the Customer's CNIC, NTN (if Customer is Organization) and Tax Filer Status. 
 
 ![5](https://user-images.githubusercontent.com/58623315/210972109-8ad9f619-769d-402e-8e13-63e1f8e4c1ee.jpg)
  
@@ -27,7 +27,7 @@
 ![6](https://user-images.githubusercontent.com/58623315/210973923-5748e4b7-c563-4e6c-90d3-bb1bd50c10ae.jpg)
 
  
-7. Fill the Vehicle details by adding the Vehicle Item, Color (1st & 2nd Priority) and Vehicle Unit (If available). 
+7. Fill out the Vehicle details by adding the Vehicle Item, Color (1st & 2nd Priority) and Vehicle Unit (If available). 
 
 ![7](https://user-images.githubusercontent.com/58623315/210975821-66bed332-7f37-4719-b601-8312744960d1.jpg)
 
@@ -35,15 +35,15 @@
 
 ![8 (1)](https://user-images.githubusercontent.com/58623315/210978145-f83ef22a-35bf-40d3-ab65-e8069e1b29fd.jpg)
 
-9. Vehicle Price is automatically filled out once we selected the Vehicle Variant.
+9. Vehicle Price is automatically filled out once we select the Vehicle Variant.
 
 ![9](https://user-images.githubusercontent.com/58623315/210987436-925e57b0-1a67-44f1-93fa-37020daebf5a.jpg)
 
-10. Payment Schedule is set by Default, but if we wants to change the payment schedule we can select the Schedule by drag down options as shown below
+10. Payment Schedule is selected by default, but if we want to change it, we can do so by dragging down the menu options, as shown below.
 
 ![12](https://user-images.githubusercontent.com/58623315/211006361-9d1088e1-e4d3-4c82-9e6b-bead0d0ef8a5.jpg)
 
-11. Add the Sales Person name in the Sales Team Table 
+11. Add the Sales Person name to the Sales Team Table 
 
 ![13](https://user-images.githubusercontent.com/58623315/211007106-7fa3faff-6cdf-4b54-a1a3-81f6a7d237f7.jpg)
 
@@ -51,26 +51,26 @@
 
 ![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
 
-13. After filling out all the details, we save and submit the Vehicle Booking Order by clicking the submit button on the top right. Now the status of the Vehicle Booking Order is **"To Receive Payment"** and **"Vehicle Booking Order Number"** has been generated. Also a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery status. 
+13. After filling out all the details, we save and submit the Vehicle Booking Order by clicking the submit button on the top right. Now the status of the Vehicle Booking Order is **"To Receive Payment"** and **"Vehicle Booking Order Number"** has been generated. Also, a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery statuses. 
 
 ![15 (1)](https://user-images.githubusercontent.com/58623315/211014408-c828cafd-0bf6-4300-a399-e6ac43c455db.jpg)
 
 
 # **Payments (To Recieve Payments)**
 
-1. Once we received payment from the customer, click on the **"Payments"** button the on top and select Customer Payment as shown below.
+1. Once we receive payment from the customer, click on the **"Payments"** button on top and select Customer Payment as shown below.
 
 ![18](https://user-images.githubusercontent.com/58623315/211259105-d13758d6-684e-4a40-af77-b29488ae241e.jpg)
 
-2. After clicking on the Customer Payment, a new document **"New Vehicle Booking Payment"** show. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will fetched from the Vehicle Booking Order.
+2. After clicking on the Customer Payment, a new document **"New Vehicle Booking Payment"** show. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will be fetched from the Vehicle Booking Order.
 
 ![19](https://user-images.githubusercontent.com/58623315/211259483-40bc18af-0ed7-43be-9951-77b4439dfb91.jpg)
 
-4. In the Instrument Table, we need to add the details of Type (Payment Method), Date, Instrument Number, Bank Name and the total amount Customer Paid as shown below. 
+4. As shown below, we must include the type (payment method), date, instrument number, bank name, and total amount paid by the customer in the instrument table. 
 
 ![21](https://user-images.githubusercontent.com/58623315/211260854-eaa92b33-03cc-4156-aa95-a66dbe0fd514.jpg)
 
-5. After submitting the Payment form, we made the deposit slip by click the top right button named, Create Deposit.
+5. After submitting the Payment form, we made the deposit slip by clicking the top right button named, Create Deposit.
 
 ![22](https://user-images.githubusercontent.com/58623315/211262510-54efd34c-db2f-48b7-ba1f-7e112e2eb31d.jpg)
 
@@ -85,19 +85,19 @@
 
 # **To Assign Allocation**
 
-1. Once we received the complete payment, we allocate the vehicle to the customer by clicking the **"Select Allocation"** button on top right. 
+1. Once we receive the complete payment, we allocate the vehicle to the customer by clicking the **"Select Allocation"** button on top right. 
 
 ![25](https://user-images.githubusercontent.com/58623315/211265137-b39c7d4c-b4d5-485b-aa30-115002a0444f.jpg)
 
-2. By clicking the button, a quick entry form will appear, in which we **Allocate the Vehicle**. If no Vehicle is allocate to the specific month, we click on **"Create a New Vehicle Allocation"**
+2. By clicking the button, a quick entry form will appear in which we will allocate the vehicle.If no Vehicle is allocate to the specific month, we click on **"Create a New Vehicle Allocation"**
 
 ![26](https://user-images.githubusercontent.com/58623315/211265725-0b72af0f-cb26-49cb-bf17-0ae1a94f1306.jpg)
 
-3. A quick entry form appear on the screen once we click, Where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. Then save and submit.
+3. A quick entry form appears on the screen once we click, where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. Then save and submit.
 
 ![27](https://user-images.githubusercontent.com/58623315/211266054-3d4ed71e-b39c-479f-b645-e9e7eca45d04.jpg)
 
-4. Click on **"Create a New Vehicle"**, another quick entry form is open and we need to fill the Vehicle Details which includes, Chassis No, Engine No, Warranty Book No, and other details as shown below. 
+4. Click on "Create a New Vehicle." A new quick entry form appears, and we must complete the Vehicle Details section, which includes the chassis number, engine number, warranty book number, and other information as shown below.. 
 
 ![27 (1)](https://user-images.githubusercontent.com/58623315/211267395-ddb4b330-a9d8-49a4-80a4-079eac3389f9.jpg)
 
@@ -108,7 +108,7 @@
 
 # **To Receive Vehicle** 
 
-1. click on **Receive Vehicle** button on the top right of Vehicle Booking Order. 
+1. Click on **Receive Vehicle** button on the top right of Vehicle Booking Order. 
 
 ![30](https://user-images.githubusercontent.com/58623315/211284239-9e160aaf-61eb-4acb-9410-85c36c01f59d.jpg)
 
@@ -116,7 +116,7 @@
 
 ![31](https://user-images.githubusercontent.com/58623315/211284847-a8ba1e50-ea86-491f-8516-267bb19e5064.jpg)
 
-3. Supplier, Customer and Vehicle details already filled from the Vehicle Booking Order. Add the Transporter details like Transporter, Driver and Bilty Number as show below.
+3.Supplier, Customer and Vehicle details are already filled in from the Vehicle Booking Order. Add the Transporter details like Transporter, Driver and Bilty Number as shown below.
 
 ![32](https://user-images.githubusercontent.com/58623315/211286750-89eefa78-070e-4ca6-b54c-ac05db47f42f.jpg)
 
@@ -135,7 +135,7 @@
 
 ![36](https://user-images.githubusercontent.com/58623315/211289696-0e8a9f5e-6dff-4b17-a4cd-a0c784b44a76.jpg)
 
-2. New Vehicle Invoice form appear on the screen. Supplier, Vehicle Booking Order, Received Date and other details already filled from the Vehicle Booking Order.
+2. The New Vehicle Invoice form appears on the screen. Supplier, Vehicle Booking Order, Received Date and other details are already filled in from the Vehicle Booking Order.
 
 ![37](https://user-images.githubusercontent.com/58623315/211290374-ef5373e3-431b-4a37-87d2-4a94671a1a53.jpg)
 
@@ -154,7 +154,7 @@
 
 ![43](https://user-images.githubusercontent.com/58623315/211293886-7cd0f534-ac58-47b8-b56e-78e75c696bf7.jpg)
 
-2. Customer and Vehicle Details already filled up from the Vehicle Booking Order. Add Broker, Transporter, Receiver Contact, Transport Receipt No (Bilty) in Received by section as shown below
+2. Customer and Vehicle details are already filled up from the Vehicle Booking Order. Add Broker, Transporter, Receiver Contact, Transport Receipt No (Bilty) in the Received by section as shown below
 
 ![46](https://user-images.githubusercontent.com/58623315/211295482-94525b0e-ef35-4b78-8ab4-63c35863fdd4.jpg)
 
@@ -168,11 +168,11 @@
 
 # To Deliver Invoice 
 
-1. Select Deliver Invoice Button at the top of Vehicle Booking Order, Vehicle Invoice Delivery form will appear.
+1. The Vehicle Invoice Delivery form will appear after you select the Deliver Invoice button at the top of the Vehicle Booking Order form.
 
 ![48](https://user-images.githubusercontent.com/58623315/211298624-b2a35e3a-664e-434f-8e2e-7126dfe3ef01.jpg)
 
-2. Customer and Vehicle Details already filled from the Vehicle Booking Order. Add Receiver contact.
+2. Add Receiver contact, as the Customer and Vehicle Details already filled from the Vehicle Booking Order.
 
 ![49](https://user-images.githubusercontent.com/58623315/211301393-27041c98-4e2c-45bc-882f-0cb7f9b9458e.jpg)
 
