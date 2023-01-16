@@ -38,7 +38,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 3. # **3. Create Vehicle Booking Order Manually** 
 
-> Home > Vehicle > Vehicle Booking Order
+> Home > Vehicle > Bookings > Vehicle Booking Order
 
 ![2](https://user-images.githubusercontent.com/58623315/210959449-1ab94fd9-403c-487b-aa1e-3a5a91e3253f.jpg)
 
