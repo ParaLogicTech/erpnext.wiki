@@ -1,3 +1,6 @@
+
+![VBO WORKFLOW FINAL  (1)](https://user-images.githubusercontent.com/58623315/212628304-bc932922-37c9-4794-a87f-65c84d3b8b22.png)
+
 There are 3 ways to create a Vehicle Booking Order
 
 1. From Vehicle Quotation: if there is an existing quotation you should create a Vehicle Booking Order from Vehicle Quotation
