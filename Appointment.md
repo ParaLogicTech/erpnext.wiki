@@ -1,6 +1,6 @@
 ## How to Make Appointments
 
-![Appointment ](https://user-images.githubusercontent.com/58623315/212693875-1a61a640-2021-4ffe-b9c9-b66540181958.svg)
+![Appointment  (1)](https://user-images.githubusercontent.com/58623315/212694383-559bc8f8-52d5-4632-b23c-b18b558d5713.svg)
 
 
 > Home > Vehicle > Vehicle Pre-Service > Appointments 
