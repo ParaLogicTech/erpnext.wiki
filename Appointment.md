@@ -1,5 +1,8 @@
 ## How to Make Appointments
 
+![Appointment ](https://user-images.githubusercontent.com/58623315/212693133-b6048e09-e019-42c2-b56d-52df5ef6b7cb.png)
+
+
 > Home > Vehicle > Vehicle Pre-Service > Appointments 
 
 1. Go to Appointment list and click on **Add Appointment** button
