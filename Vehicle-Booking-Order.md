@@ -16,26 +16,26 @@ In order to create a Vehicle Booking Order against a Vehicle Quotation or an Opp
 3. From Lead Form
 
 
- # **From Lead Form**
+ # **Converting Lead to Customer**
 
 Click on the top-right option of the **Create** drop-down button in the Lead form and select the Customer as shown below.
 
 ![36](https://user-images.githubusercontent.com/58623315/207528812-ec60fa98-5e63-474f-aa55-3d0e7375f9be.png)
 
 
-1. # **From Vehicle Quotation**
+# **1. From Vehicle Quotation**
 
 To create a Vehicle Booking Order against a Vehicle Quotation, click on **Vehicle Booking Order** from the **Create** drop-down button in the Vehicle Quotation form. The relevant field values will be copied over and the Vehicle Quotation and the Opportunity linked against the Vehicle Quotation will both be marked as "Converted" upon submission of the Vehicle Booking Order.
 
 ![18](https://user-images.githubusercontent.com/58623315/206176655-3446dc35-d8a2-41de-a496-532792f92612.png)
 
-2. # **From Opportunity**
+2. # **2. From Opportunity**
 
 To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Booking Order** from the **Create** drop-down button in the Opportunity form. The relevant field values will be copied over and the Opportunity will be marked as "Converted" upon submission of the Vehicle Booking Order.
 
 ![17](https://user-images.githubusercontent.com/58623315/206176078-4d866a70-003e-4347-a509-6280f71fba6f.png)
 
-3. # **Create Vehicle Booking Order Manually** 
+3. # **3. Create Vehicle Booking Order Manually** 
 
 > Home > Vehicle > Vehicle Booking Order
 
