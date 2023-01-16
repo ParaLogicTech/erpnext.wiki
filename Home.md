@@ -13,3 +13,7 @@ Opportunity: https://github.com/ParaLogicTech/erpnext/wiki/Opportunity
 Vehicle Quotation: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Quotation
 
 Vehicle Booking Order: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Booking-Order
+
+Appointment: https://github.com/ParaLogicTech/erpnext/wiki/Appointment
+
+Repair Order: https://github.com/ParaLogicTech/erpnext/wiki/Repair-Order
