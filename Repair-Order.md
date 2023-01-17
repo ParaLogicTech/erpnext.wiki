@@ -170,22 +170,41 @@ There are two ways of making Repair Order
 
 2. Click on the **Select Appointment** button on the top of Repair order as shown below
 
-
+![86](https://user-images.githubusercontent.com/58623315/212904352-c118eca4-0c94-4d9f-a2d6-3552f70b72ab.jpg)
 
 3. Select the **Appointment** from the drop down menu.
 
+![87](https://user-images.githubusercontent.com/58623315/212906107-9c1a3bce-54f1-4d19-8972-ece398438dd5.jpg)
+
 4. Many of the details of the Repair Order will be filled from the Appointment
+
+![89](https://user-images.githubusercontent.com/58623315/212906603-fdf4d878-71c2-4398-9541-f6f7b0ba76d8.jpg)
 
 5. Then we repeat all the above mentioned steps of making Sales Order (Service and Material), Delivery Note, Sales Invoice and Gate pass.
 
+
 ## 2. Request Pre-delivery Inspection Repair Order from Vehicle Booking Order
 
-> Home > Vehicle > Vehicle Booking Order 
+> Home > Vehicle > Bookings > Vehicle Booking Order 
 
-1. Go to the Vehicle Booking Order list and click on the completed VBO
-2. Click on service button at the top right. Click on the request PDI. Now the Status of PDI is change to the **Requested** in the Stats.
-3. Again click on the service button and select Create Repair Order option.
+1. Go to the Vehicle Booking Order list and click on the completed Vehicle Booking Order. 
+
+![91](https://user-images.githubusercontent.com/58623315/212911352-af324f13-4e33-4073-8210-3bda37d51575.jpg)
+
+2. Click on service button at the top right. Click on the request PDI.
+
+![92](https://user-images.githubusercontent.com/58623315/212913297-cfc7c9f3-2e0e-4d7d-af24-44324f9f6b5b.jpg)
+
+3. Now the Status of PDI is change to the **Requested** in the Stats.
+
+![93](https://user-images.githubusercontent.com/58623315/212913643-0c997ffb-53aa-494a-af7c-0214c08c1fbc.jpg)
+
+4. Again click on the service button and select Create Repair Order option.
+
+![94](https://user-images.githubusercontent.com/58623315/212914222-67d9aa51-12a1-4917-b534-b40d27d0f795.jpg)
+
 4. A new form appear on the screen named as New Repair Order.
+
 5. Then we repeat all the above mentioned steps of making Sales Order (Service and Material), Delivery Note, Sales Invoice and Gate pass.
 
 ## Insight
