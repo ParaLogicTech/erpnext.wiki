@@ -12,71 +12,170 @@ There are two ways of making Repair Order
 
 > Home > Vehicle > Vehicle Service > Repair Order
 
+![51 (1)](https://user-images.githubusercontent.com/58623315/212839278-eb69e608-c973-4bff-98ee-8ac269a664bd.jpg)
+
 1. Go to Repair order list and click on **Add Repair Order** button
-2. As shown below, select Project Type and Project Workshop from the drop-down menus.
+
+![53](https://user-images.githubusercontent.com/58623315/212840500-85af82a6-39ca-4882-ab0c-72fd281eb12d.jpg)
+
+2. Select Project Type as shown below
+
+![54](https://user-images.githubusercontent.com/58623315/212841275-fb48a568-915a-42aa-b7d6-f05033d3d425.jpg)
+
+3. Select Project Workshop from the drop-down menu as shown below.
+
+![55 (1)](https://user-images.githubusercontent.com/58623315/212843520-dd073e28-5ce4-4735-b361-5c99ebfa145d.jpg)
+
+4. Add Voice of Customer. The service detailing required by the Customer.
+
+![56](https://user-images.githubusercontent.com/58623315/212844603-8b53264f-26c9-4975-9789-65eaf9b2589e.jpg)
+
 3. Select Advisor and Service Manager as shown below.
-4. Select Customer, and all the vehicles owned by them will be shown as below. Then select the Vehicle that is at the dealership for Service.
-5. Once you select the Vehicle, all the vehicle details will be filled in Vehicle Section as shown below
-6. Add secondary contact number (if any)
-7. Add work details as shown below
-8. Add insurance details (If applicable)
-9. Add Project Template, check mark on Panel Work (if the project type is of Body Shop)
-10. Add Panel Details as shown below.
-11. Add Vehicle Readings and Check list table as shown below
-12. Now save and submit the form and the status of Repair order is **To Receive Vehicle**
+
+![57](https://user-images.githubusercontent.com/58623315/212845087-4fa989c9-ce8d-4a23-8881-3c2ab8151c94.jpg)
+
+4. After selecting Customer, **Customer Vehicle** section shows up where we get all details of Vehicles owned by the Customer.
+
+![58](https://user-images.githubusercontent.com/58623315/212853621-acfcf0b3-5e07-4e1a-8deb-63a26e4890b2.jpg)
+
+5. Select the Vehicle from Customer Vehicle section. Vehicle details will be filled in Vehicle Section as shown below
+
+![59](https://user-images.githubusercontent.com/58623315/212854949-cae0adc0-2d94-49dc-a5cc-9eec6a852dc0.jpg)
+
+6. Add work details and secondary contact number (if any) as shown below
+
+![60](https://user-images.githubusercontent.com/58623315/212856326-1bfea9ae-a0c5-4302-b987-7eb92165ba17.jpg)
+
+7. Add insurance details (If applicable)
+
+![61](https://user-images.githubusercontent.com/58623315/212857605-2ddd767a-a909-407a-832b-4bff31ac7f22.jpg)
+
+9. Add Project Template, check mark on Panel Work (if the project type is of Body Shop). Add Panel Details as shown below.
+
+![62](https://user-images.githubusercontent.com/58623315/212858859-93245a81-f9d4-4db7-8198-5d1150193471.jpg)
+
+10. Add Vehicle Readings and Check list table as shown below
+
+![63](https://user-images.githubusercontent.com/58623315/212860076-6c3a59cf-3224-442c-8314-4ed9c374a5f2.jpg)
+
+11. After submission of the Repair Order, a Repair Order Number will automatically generated. While the status of Repair order is **To Receive Vehicle**. A Stats dashboard is updating the Repair Order and Payment Statuses.
+
+![64](https://user-images.githubusercontent.com/58623315/212861880-5a5daaf1-7cf2-4fbe-b6dd-5db84b5f61d2.jpg)
 
  
 ### **To Receive Vehicle**
-1. Select **Vehicle** button on the top right of RO and choose Receive Vehicle from the drop down menu
-2. A new vehicle service receipt showed up. Save and submit the form, as all the details have already been filled in by the RO, after going through all the details in the form.
+1. Select **Vehicle** button on the top right of Repair Order and choose Receive Vehicle from the drop down menu.
+
+![65](https://user-images.githubusercontent.com/58623315/212862645-a128acd4-33ba-4386-8501-15b7909a5c78.jpg)
+
+2. A new Vehicle Service Receipt showed up. Save and submit the form, as all the details have already been filled in by the Repair Order, after going through all the details in the form.
+
+![66](https://user-images.githubusercontent.com/58623315/212863715-a240a1a7-f6c2-4d8a-a868-e37e9b0c1f1a.jpg)
 
 ###  **Sales Order For the Service**
-4. Click on the **Create**  button on the top right of the Repair Order and select the Sales Order (Service) from the drag down menu as shown below.
-5. A new sales order form open ups and all the details already been filled from the RO.
-6. Add the rates of Body and Paint labour in the Item section as shown below
-6. Save and Submit the form.
+1. Click on the **Create**  button on the top right of the Repair Order and select the Sales Order (Service) from the drag down menu as shown below.
+
+![67](https://user-images.githubusercontent.com/58623315/212864659-a0c659d6-dc45-48bf-8a77-2932d4527d10.jpg)
+
+2. A new sales order form open ups and all the details already been filled from the Repair Order.
+
+![68](https://user-images.githubusercontent.com/58623315/212865552-b4f43045-80c4-4962-a91a-bf94c217a53c.jpg)
+
+3. Add the rates of Body and Paint labour in the Item section as shown below
+
+![69](https://user-images.githubusercontent.com/58623315/212866289-f51c648f-f3c8-4a4f-9c93-8fe22e5cacb5.jpg)
+
+4. Save and Submit the form.
 
 ### **Sales Order For the Materials**
 
 1. Click on the **Create** button on the top right of the Repair Order and select the Sales Order (Material) from the drag down menu as shown below.
+
+![70](https://user-images.githubusercontent.com/58623315/212867160-ff8be0b8-3c2d-44ff-b6f2-c4f45a9fff67.jpg)
+
 2. A new sales order form open ups and all the details already been filled from the RO.
-3. Add the Parts and Other item used during the service in the item table as shown below
+
+![72](https://user-images.githubusercontent.com/58623315/212868648-279ae810-9d86-4a1e-a899-7122d93484aa.jpg)
+
+3. Add the Parts and Other item used during the service in the item table as shown below.
+
+![71](https://user-images.githubusercontent.com/58623315/212868821-a34115e6-5d74-4f4f-9d80-e5c8670ecb99.jpg)
+
 4. Save and Submit the form.
 
 ### **Delivery Note**
 
-1. Click on the **Create** button on the top right of the Repair Order and select Delivery Note option as shown below 
-2. Many of the details already fetched from the Sales Order (Material).
-3. Add the transaction type from the drag down menu as shown below
-4. Items already fetched from from the Sales Order (Material).
-5. Save and submit the form.
+1. Click on the **Create** button on the top right of the Repair Order and select Delivery Note option as shown below.
+ 
+![73](https://user-images.githubusercontent.com/58623315/212869679-eb435061-492b-4da0-a4e3-becefe69c788.jpg)
+
+2. Many of the details already fetched from the Repair Order. 
+
+![74](https://user-images.githubusercontent.com/58623315/212870274-e0ed5cc4-741e-4a56-9f51-e3b250617e3d.jpg)
+
+3. Items already fetched from from the Sales Order (Material).
+
+![75](https://user-images.githubusercontent.com/58623315/212871041-a5f6267f-7ddf-427b-bb1f-75fed4b6f847.jpg)
+
+4. Save and submit the form.
 
 ###  **Sales Invoice**
 
-1. Click on the **Create** button on the top right of the Repair Order and select Sales Invoice option as shown below
+1. Click on the **Create** button on the top right of the Repair Order and select Sales Invoice option as shown below.
+
+![76](https://user-images.githubusercontent.com/58623315/212871418-56ae2c2c-d90e-4451-bfcd-75c7c83aacaf.jpg)
+
 2. Customer and Vehicle details already filled from the Repair Order
+
+![77](https://user-images.githubusercontent.com/58623315/212872473-6c9b8ae0-82df-4933-849d-c92801d21fa0.jpg)
+
 3. Items to be billed will be filled from the both sales order (service & material)
-4. Add the payment details in the Payment details (either its in form of cash or Credit Card)
-5. If the Customer paid the extra amount, then the change amount shown as below  
-6. A stats dashboard on the top of Repair Order, shows the all working and billing status of the Repair Order
+
+![78](https://user-images.githubusercontent.com/58623315/212873141-20efe272-4fd9-4df1-851e-8aff47f89d5c.jpg)
+
+4. Add the payment details in the Payment details (either its in form of cash or Credit Card). If the Customer paid the extra amount, then the change amount shown as below. 
+
+![81](https://user-images.githubusercontent.com/58623315/212876332-c70e7880-f34e-403c-8c06-c95179d420d7.jpg)
+ 
+5. A stats dashboard on the top of Repair Order, shows all working and billing status of the Repair Order
+
+![82](https://user-images.githubusercontent.com/58623315/212877241-33face7b-dd5c-4980-aeb9-d31903a9788f.jpg)
+
 
 ### **Gate Pass**
 
 1. Once we are done with the payment and service of the vehicle, we create the Gate Pass
-2. Click on the **Vehicle** button on the top right of the Repair Order and select Gate Pass
-3. A **Vehicle Gate Pass** form shows. 
-4. All the details already filled from the RO in Gate Pass. 
-5. Go through the details, then save and submit the Gate Pass.
-6. After the Gate Pass, the Repair Order Status is now completed as shown below.
+2. Click on the **Vehicle** button on the top right of the Repair Order and select Create Gate Pass.
+
+![83](https://user-images.githubusercontent.com/58623315/212878373-48f3b236-b449-4325-8aa7-51c46ee43d20.jpg)
+
+4. All the details already filled from the RO in Gate Pass. Go through the details, then save and submit the Gate Pass.
+
+![84](https://user-images.githubusercontent.com/58623315/212878733-1db8d554-522c-4c13-bc98-6ef2bb9542df.jpg)
+
+5. After the Gate Pass, the Repair Order Status is now completed as shown below.
+
+![85](https://user-images.githubusercontent.com/58623315/212879307-b7a217d5-0125-4cb1-9a9a-0d7e57d08aa2.jpg)
+
 
 ###  Repair Order Through Appointment 
 
 > Home > Vehicle > Vehicle Service > Repair Order
 
+![51 (1)](https://user-images.githubusercontent.com/58623315/212839278-eb69e608-c973-4bff-98ee-8ac269a664bd.jpg)
+
 1. Go to Repair order list and click on **Add Repair Order** button
+
+![53](https://user-images.githubusercontent.com/58623315/212840500-85af82a6-39ca-4882-ab0c-72fd281eb12d.jpg)
+
 2. Click on the **Select Appointment** button on the top of Repair order as shown below
+
+
+
 3. Select the **Appointment** from the drop down menu.
+
 4. Many of the details of the Repair Order will be filled from the Appointment
+
 5. Then we repeat all the above mentioned steps of making Sales Order (Service and Material), Delivery Note, Sales Invoice and Gate pass.
 
 ## 2. Request Pre-delivery Inspection Repair Order from Vehicle Booking Order
