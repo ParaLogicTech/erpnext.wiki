@@ -77,7 +77,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![9](https://user-images.githubusercontent.com/58623315/210987436-925e57b0-1a67-44f1-93fa-37020daebf5a.jpg)
 
-9. Payment Schedule is selected by default, but if we want to change it, we can do so by dragging down the menu options, as shown below.
+9. Payment Schedule is selected by default, but if we want to change it, we can do by dragging down the menu options, as shown below.
 
 ![12](https://user-images.githubusercontent.com/58623315/211006361-9d1088e1-e4d3-4c82-9e6b-bead0d0ef8a5.jpg)
 
