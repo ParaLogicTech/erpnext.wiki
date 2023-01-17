@@ -30,13 +30,13 @@ To create a Vehicle Booking Order against a Vehicle Quotation, click on **Vehicl
 
 ![18](https://user-images.githubusercontent.com/58623315/206176655-3446dc35-d8a2-41de-a496-532792f92612.png)
 
-2. # **2. From Opportunity**
+# **2. From Opportunity**
 
 To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Booking Order** from the **Create** drop-down button in the Opportunity form. The relevant field values will be copied over and the Opportunity will be marked as "Converted" upon submission of the Vehicle Booking Order.
 
 ![17](https://user-images.githubusercontent.com/58623315/206176078-4d866a70-003e-4347-a509-6280f71fba6f.png)
 
-3. # **3. Create Vehicle Booking Order Manually** 
+# **3. Create Vehicle Booking Order Manually** 
 
 > Home > Vehicle > Bookings > Vehicle Booking Order
 
