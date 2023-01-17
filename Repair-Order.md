@@ -203,7 +203,9 @@ There are two ways of making Repair Order
 
 ![94](https://user-images.githubusercontent.com/58623315/212914222-67d9aa51-12a1-4917-b534-b40d27d0f795.jpg)
 
-4. A new form appear on the screen named as New Repair Order.
+4. A new Repair Order form appear on the screen named as Pre-Delivery Inspection 
+
+![95](https://user-images.githubusercontent.com/58623315/212915765-d36b91a6-4281-4483-a4ce-9e76dd34470c.jpg)
 
 5. Then we repeat all the above mentioned steps of making Sales Order (Service and Material), Delivery Note, Sales Invoice and Gate pass.
 
