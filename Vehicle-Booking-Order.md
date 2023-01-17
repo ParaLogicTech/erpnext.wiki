@@ -127,7 +127,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![25](https://user-images.githubusercontent.com/58623315/211265137-b39c7d4c-b4d5-485b-aa30-115002a0444f.jpg)
 
-2. By clicking the button, a quick entry form will appear in which we will allocate the vehicle.If no Vehicle is allocate to the specific month, we click on **"Create a New Vehicle Allocation"**
+2. By clicking the button, a quick entry form will appear in which we will allocate the vehicle.If no Vehicle is allocated to the specific month, we click on **"Create a New Vehicle Allocation"**
 
 ![26](https://user-images.githubusercontent.com/58623315/211265725-0b72af0f-cb26-49cb-bf17-0ae1a94f1306.jpg)
 
