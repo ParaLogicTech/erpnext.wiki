@@ -46,8 +46,11 @@
 
 ![106](https://user-images.githubusercontent.com/58623315/213407895-88b9c38d-51a1-4046-9a14-5b4d5ea8f82a.jpg)
 
-11. A New Appointment Form appears on the screen, where we add the new date and time in the **Appointment Time** and **Time Slot**. After adding the date and time, we save and submit the form.
+11. A New Appointment Form appears on the screen, where we add the new date and time in the **Appointment Time** and **Time Slot**. After adding the date and time, save and submit the form.
 
 ![107 (1)](https://user-images.githubusercontent.com/58623315/213414311-85b68ebb-5cdb-49e9-a990-4b120345bd78.jpg)
 
 9. Click the **Create** button on the top of Appointment and Select Repair Order as shown below.
+
+![108 (1)](https://user-images.githubusercontent.com/58623315/213447364-b165bfa1-7f11-4a16-b1a7-1cb1676d7134.jpg)
+
