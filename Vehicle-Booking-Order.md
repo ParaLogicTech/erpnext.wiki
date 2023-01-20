@@ -38,7 +38,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 # **3. Create Vehicle Booking Order Manually** 
 
-> Home > Vehicle > Bookings > Vehicle Booking Order
+> Home > Vehicles > Booking > Vehicle Booking Order
 
 ![2](https://user-images.githubusercontent.com/58623315/210959449-1ab94fd9-403c-487b-aa1e-3a5a91e3253f.jpg)
 
@@ -60,12 +60,12 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![5](https://user-images.githubusercontent.com/58623315/210972109-8ad9f619-769d-402e-8e13-63e1f8e4c1ee.jpg)
  
-5. Add Financier and Financed Type (If applicable), along with the booking Details (Booking Date & Number).
+5. Add Financer and Finance Type (If applicable), along with the booking Details (Booking Date & Number).
 
 ![6](https://user-images.githubusercontent.com/58623315/210973923-5748e4b7-c563-4e6c-90d3-bb1bd50c10ae.jpg)
 
  
-6. Fill out the Vehicle details by adding the Vehicle Item, Color (1st & 2nd Priority) and Vehicle Unit (If available). 
+6. Fill out the Vehicle details by adding the Vehicle Item, Color (1st & 2nd Priority).
 
 ![7](https://user-images.githubusercontent.com/58623315/210975821-66bed332-7f37-4719-b601-8312744960d1.jpg)
 
