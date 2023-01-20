@@ -27,7 +27,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![2](https://user-images.githubusercontent.com/58623315/210959449-1ab94fd9-403c-487b-aa1e-3a5a91e3253f.jpg)
 
-1. Go to the Vehicle Booking Order list and click on **"Add Vehicle Booking Order"**
+1. Go to the Vehicle Booking Order list and click on **"Add Vehicle Booking Order"**.
 
 ![3](https://user-images.githubusercontent.com/58623315/210959337-407b225e-c7c5-4618-96b2-62f8430ec03e.jpg)
 
@@ -41,7 +41,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 ![4](https://user-images.githubusercontent.com/58623315/210971381-e18c7acb-76a2-49f0-8709-da42c8c96a8b.jpg)
 
 
-4. A quick entry form will appear on the screen, where you can enter customer information. 
+4. A quick entry form will appear on the screen, where you enter customer information. 
 
 ![5](https://user-images.githubusercontent.com/58623315/210972109-8ad9f619-769d-402e-8e13-63e1f8e4c1ee.jpg)
 
@@ -50,7 +50,6 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![6](https://user-images.githubusercontent.com/58623315/210973923-5748e4b7-c563-4e6c-90d3-bb1bd50c10ae.jpg)
 
- 
 6. Fill out the Vehicle details by adding the Vehicle Item, Color (1st & 2nd Priority).
 
 ![7](https://user-images.githubusercontent.com/58623315/210975821-66bed332-7f37-4719-b601-8312744960d1.jpg)
@@ -59,9 +58,9 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![8 (1)](https://user-images.githubusercontent.com/58623315/210978145-f83ef22a-35bf-40d3-ab65-e8069e1b29fd.jpg)
 
-8. Vehicle Price will be fetched from Vehicle Variant on selection of Vehicle Variant
+8. Vehicle Price will be fetched on selection of Vehicle Variant.
 
-![9](https://user-images.githubusercontent.com/58623315/210987436-925e57b0-1a67-44f1-93fa-37020daebf5a.jpg)
+![109](https://user-images.githubusercontent.com/58623315/213684061-1326e40c-0fb0-47c8-b7aa-dd3c3ef6aabd.jpg)
 
 9. Payment Schedule will select by default based on the Vehicle model, but if you want to change it, you can change it by drag down option as shown below.
 
@@ -71,11 +70,11 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![13](https://user-images.githubusercontent.com/58623315/211007106-7fa3faff-6cdf-4b54-a1a3-81f6a7d237f7.jpg)
 
-11. The Terms and Conditions will be set by selecting the "Terms and Conditions Template as shown below 
+11. The Terms and Conditions will be set by selected in the "Terms and Conditions Template as shown below 
 
 ![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
 
-12. After filling out all the details, save and submit the Vehicle Booking Order by clicking the submit button on the top right. Now the status of the Vehicle Booking Order is **"To Receive Payment"** and **"Vehicle Booking Order Number"** has been generated. Also, a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery statuses. 
+12. After filling out all the details, save and submit. Now the status of the Vehicle Booking Order is **"To Receive Payment"** and **"Vehicle Booking Order Number"** has been generated. Also, a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery statuses. 
 
 ![15 (1)](https://user-images.githubusercontent.com/58623315/211014408-c828cafd-0bf6-4300-a399-e6ac43c455db.jpg)
 
@@ -90,9 +89,9 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![19](https://user-images.githubusercontent.com/58623315/211259483-40bc18af-0ed7-43be-9951-77b4439dfb91.jpg)
 
-3. As shown below, we must include the type (payment method), date, instrument number, bank name, and total amount paid by the customer in the instrument table. 
+3. As shown below, add the type (payment method), date, instrument number, bank name, and total amount paid by the customer in the instrument table. 
 
-![21](https://user-images.githubusercontent.com/58623315/211260854-eaa92b33-03cc-4156-aa95-a66dbe0fd514.jpg)
+![110](https://user-images.githubusercontent.com/58623315/213684397-5f849746-12c9-451d-aa4a-5081b429da5e.jpg)
 
 4. After submitting the Payment form, we made the deposit slip by clicking the top right button named, Create Deposit.
 
