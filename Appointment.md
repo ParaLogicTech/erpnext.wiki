@@ -18,7 +18,7 @@
 
 ![99](https://user-images.githubusercontent.com/58623315/213401354-606626a9-e131-42a2-b4e1-9f2772ad5483.jpg)
 
-4. Select Customer. Once you select the Customer, all the Customer Vehicle show up.
+4. Select Customer. Once you select the Customer, all the Customer's Vehicle show up.
 
 ![100](https://user-images.githubusercontent.com/58623315/213402461-705f5d2a-2699-4ef5-82eb-a69a9ddc1fe0.jpg)
 
@@ -38,7 +38,7 @@
 
 ![104](https://user-images.githubusercontent.com/58623315/213405976-1a7d232a-1a04-4b5e-a7e5-e38ab2a90a6e.jpg)
 
-9. A Custom confirmation and reminder message was sent to the Customer, whose status showed up in the Stats.
+9. A Custom confirmation and reminder message will be sent to the Customer, whose status show up in the Stats.
 
 ![105](https://user-images.githubusercontent.com/58623315/213406946-6cc86cc7-c720-4b4d-9dd1-82bb246aeae0.jpg)
 
@@ -46,7 +46,7 @@
 
 ![106](https://user-images.githubusercontent.com/58623315/213407895-88b9c38d-51a1-4046-9a14-5b4d5ea8f82a.jpg)
 
-11. A New Appointment Form appears on the screen, add the new date and time in the **Appointment Time** and **Time Slot**. Save and submit the form.
+11. A New Appointment Form will appear on the screen, add the new date and time in the **Appointment Time** and **Time Slot**. Save and submit the form.
 
 ![107 (1)](https://user-images.githubusercontent.com/58623315/213414311-85b68ebb-5cdb-49e9-a990-4b120345bd78.jpg)
 
