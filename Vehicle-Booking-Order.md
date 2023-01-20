@@ -70,7 +70,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![13](https://user-images.githubusercontent.com/58623315/211007106-7fa3faff-6cdf-4b54-a1a3-81f6a7d237f7.jpg)
 
-11. The Terms and Conditions will be set by selected in the "Terms and Conditions Template as shown below 
+11. The Terms and Conditions will be selected in the "Terms and Conditions Template as shown below 
 
 ![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
 
@@ -81,7 +81,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ## **Payments (To Receive Payments)**
 
-1. Once we receive payment from the customer, click on the **"Payments"** button on top and select **Customer Payment** as shown below.
+1. Click on the **"Payments"** button on top and select **Customer Payment** as shown below.
 
 ![18](https://user-images.githubusercontent.com/58623315/211259105-d13758d6-684e-4a40-af77-b29488ae241e.jpg)
 
@@ -93,13 +93,14 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![110](https://user-images.githubusercontent.com/58623315/213684397-5f849746-12c9-451d-aa4a-5081b429da5e.jpg)
 
-4. After submitting the Payment form, we made the deposit slip by clicking the top right button named, Create Deposit.
+4. After submitting the Payment form, create the deposit slip by clicking the top right button named, **Create Deposit**.
 
 ![22](https://user-images.githubusercontent.com/58623315/211262510-54efd34c-db2f-48b7-ba1f-7e112e2eb31d.jpg)
 
-5. In deposit form, all the relevant field will be filled by the Vehicle Booking Payment's form and we need to fill the Deposit Slip Number and Deposit type (NCS or direct deposit) as shown below. 
+5. Add the Deposit Slip Number and Deposit type (NCS or direct deposit) as all the other details auto filled by the Vehicle Payment Form.
 
-![23](https://user-images.githubusercontent.com/58623315/211263950-eecfb86a-92cc-4858-82a3-2a0df47b2b7d.jpg)
+![111](https://user-images.githubusercontent.com/58623315/213690887-2eeba25e-ecee-4c9e-bc2c-c9752b7b75f5.jpg)
+
 
 6. Now Vehicle Booking Order status is **"To Assign Allocation"**
 
@@ -112,19 +113,19 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![25](https://user-images.githubusercontent.com/58623315/211265137-b39c7d4c-b4d5-485b-aa30-115002a0444f.jpg)
 
-2. By clicking the button, a quick entry form will appear in which we will allocate the vehicle.If no Vehicle is allocated to the specific month, we click on **"Create a New Vehicle Allocation"**
+2. A quick entry form will appear in which we will allocate the vehicle.
 
-![26](https://user-images.githubusercontent.com/58623315/211265725-0b72af0f-cb26-49cb-bf17-0ae1a94f1306.jpg)
+![112](https://user-images.githubusercontent.com/58623315/213693189-aaab7195-e0c0-4503-83d1-9e7dda141f98.jpg)
 
-3. A quick entry form appears on the screen once we click, where we add the Allocation Code, Serial No, Allocation Period, Delivery Period. Then save and submit.
+3. Select the Vehicle Unit by clicking the **Select Vehicle (Unit)** button on top right of Vehicle Booking order.
 
-![27](https://user-images.githubusercontent.com/58623315/211266054-3d4ed71e-b39c-479f-b645-e9e7eca45d04.jpg)
+![113](https://user-images.githubusercontent.com/58623315/213695150-7ee2af9c-4648-4670-a08c-fed26b22af0c.jpg)
 
-4. Click on "Create a New Vehicle." A new quick entry form appears, and we must complete the Vehicle Details section, which includes the chassis number, engine number, warranty book number, and other information as shown below.. 
+4. Select the Vehicle from the quick entry form which will appear.
 
-![27 (1)](https://user-images.githubusercontent.com/58623315/211267395-ddb4b330-a9d8-49a4-80a4-079eac3389f9.jpg)
+![114](https://user-images.githubusercontent.com/58623315/213695717-75a7a19a-9b7c-44ae-a067-f252a1e8faf9.jpg)
 
-5. Now our Vehicle Booking Order status is **"To Receive Vehicle"**
+5. Now Vehicle Booking Order status is **"To Receive Vehicle"**
 
 ![29](https://user-images.githubusercontent.com/58623315/211283861-ce143262-ec90-4b3a-831d-0a8b6a16ebab.jpg)
 
@@ -139,7 +140,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![31](https://user-images.githubusercontent.com/58623315/211284847-a8ba1e50-ea86-491f-8516-267bb19e5064.jpg)
 
-3.Supplier, Customer and Vehicle details are already filled in from the Vehicle Booking Order. Add the Transporter details like Transporter, Driver and Bilty Number as shown below.
+3.Supplier, Customer and Vehicle details are already filled from the Vehicle Booking Order. Add the Transporter details like Transporter, Driver and Bilty Number as shown below.
 
 ![32](https://user-images.githubusercontent.com/58623315/211286750-89eefa78-070e-4ca6-b54c-ac05db47f42f.jpg)
 
