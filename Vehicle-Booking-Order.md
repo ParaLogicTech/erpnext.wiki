@@ -8,21 +8,6 @@ There are 3 ways to create a Vehicle Booking Order
 2. From Opportunity: you can also create a Vehicle Booking Order against an Opportunity if there are no Vehicle Quotations against the Opportunity
 3. Manually: if there is no Opportunity or Vehicle Quotation, you can also create a Vehicle Booking Order manually.
 
-# Converting a Lead to a Customer
-
-In order to create a Vehicle Booking Order against a Vehicle Quotation or an Opportunity, a Lead must first be converted to a Customer. There are 3 ways to convert a Lead to a Customer:
-
-1. From Vehicle Quotation
-2. From Opportunity
-3. From Lead Form
-
-
- # **Converting Lead to Customer**
-
-Click on the top-right option of the **Create** drop-down button in the Lead form and select the Customer as shown below.
-
-![36](https://user-images.githubusercontent.com/58623315/207528812-ec60fa98-5e63-474f-aa55-3d0e7375f9be.png)
-
 
 # **1. From Vehicle Quotation**
 
@@ -51,14 +36,15 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 ![1](https://user-images.githubusercontent.com/58623315/210969655-9ec3887c-6173-4fdc-be94-b514e63f3c67.jpg)
 
 
-3. If the customer is new, then  make the customer. For new Customers,, we click on **"Create a New Customer"**. 
+3. New customer will be made by clicking on **"Create a New Customer"**. 
 
 ![4](https://user-images.githubusercontent.com/58623315/210971381-e18c7acb-76a2-49f0-8709-da42c8c96a8b.jpg)
 
 
-4. A quick entry form appears on the screen, where you can enter customer information such as Customer Type, Full Name, Customer Reference (if any), Customer Group, as well as Customer Address and Contact Details. Also add the Customer's CNIC, NTN (if Customer is Organization) and Tax Filer Status. 
+4. A quick entry form will appear on the screen, where you can enter customer information. 
 
 ![5](https://user-images.githubusercontent.com/58623315/210972109-8ad9f619-769d-402e-8e13-63e1f8e4c1ee.jpg)
+
  
 5. Add Financer and Finance Type (If applicable), along with the booking Details (Booking Date & Number).
 
@@ -77,7 +63,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![9](https://user-images.githubusercontent.com/58623315/210987436-925e57b0-1a67-44f1-93fa-37020daebf5a.jpg)
 
-9. Payment Schedule is selected by default, but if we want to change it, we can do by dragging down the menu options, as shown below.
+9. Payment Schedule will select by default based on the Vehicle model, but if you want to change it, you can change it by drag down option as shown below.
 
 ![12](https://user-images.githubusercontent.com/58623315/211006361-9d1088e1-e4d3-4c82-9e6b-bead0d0ef8a5.jpg)
 
@@ -85,11 +71,11 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![13](https://user-images.githubusercontent.com/58623315/211007106-7fa3faff-6cdf-4b54-a1a3-81f6a7d237f7.jpg)
 
-11. The Terms and Conditions can be set by selecting the "Terms and Conditions Template as shown below 
+11. The Terms and Conditions will be set by selecting the "Terms and Conditions Template as shown below 
 
 ![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
 
-12. After filling out all the details, we save and submit the Vehicle Booking Order by clicking the submit button on the top right. Now the status of the Vehicle Booking Order is **"To Receive Payment"** and **"Vehicle Booking Order Number"** has been generated. Also, a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery statuses. 
+12. After filling out all the details, save and submit the Vehicle Booking Order by clicking the submit button on the top right. Now the status of the Vehicle Booking Order is **"To Receive Payment"** and **"Vehicle Booking Order Number"** has been generated. Also, a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery statuses. 
 
 ![15 (1)](https://user-images.githubusercontent.com/58623315/211014408-c828cafd-0bf6-4300-a399-e6ac43c455db.jpg)
 
