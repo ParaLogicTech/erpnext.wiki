@@ -51,7 +51,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 ![1](https://user-images.githubusercontent.com/58623315/210969655-9ec3887c-6173-4fdc-be94-b514e63f3c67.jpg)
 
 
-3. If the customer is new, then we make the customer first. For new Customers,, we click on **"Create a New Customer"**. 
+3. If the customer is new, then  make the customer. For new Customers,, we click on **"Create a New Customer"**. 
 
 ![4](https://user-images.githubusercontent.com/58623315/210971381-e18c7acb-76a2-49f0-8709-da42c8c96a8b.jpg)
 
@@ -96,7 +96,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ## **Payments (To Receive Payments)**
 
-1. Once we receive payment from the customer, click on the **"Payments"** button on top and select Customer Payment as shown below.
+1. Once we receive payment from the customer, click on the **"Payments"** button on top and select **Customer Payment** as shown below.
 
 ![18](https://user-images.githubusercontent.com/58623315/211259105-d13758d6-684e-4a40-af77-b29488ae241e.jpg)
 
