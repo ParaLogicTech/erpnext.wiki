@@ -70,7 +70,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![13](https://user-images.githubusercontent.com/58623315/211007106-7fa3faff-6cdf-4b54-a1a3-81f6a7d237f7.jpg)
 
-11. The Terms and Conditions will be selected in the "Terms and Conditions Template as shown below 
+11. Terms and Conditions will be selected in the "Terms and Conditions Template as shown below 
 
 ![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
 
@@ -85,11 +85,11 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![18](https://user-images.githubusercontent.com/58623315/211259105-d13758d6-684e-4a40-af77-b29488ae241e.jpg)
 
-2. A new form **"New Vehicle Booking Payment"** show. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will be fetched from the Vehicle Booking Order.
+2. A new form **"New Vehicle Booking Payment"** will show. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will be fetched from the Vehicle Booking Order.
 
 ![19](https://user-images.githubusercontent.com/58623315/211259483-40bc18af-0ed7-43be-9951-77b4439dfb91.jpg)
 
-3. As shown below, add the type (payment method), date, instrument number, bank name, and total amount paid by the customer in the instrument table. 
+3. Add the type (payment method), date, instrument number, bank name, and total amount paid by the customer in the instrument table. 
 
 ![110](https://user-images.githubusercontent.com/58623315/213684397-5f849746-12c9-451d-aa4a-5081b429da5e.jpg)
 
@@ -135,7 +135,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![30](https://user-images.githubusercontent.com/58623315/211284239-9e160aaf-61eb-4acb-9410-85c36c01f59d.jpg)
 
-2. **New Vehicle Receipt** Form will appear on the screen 
+2. **New Vehicle Receipt** form will appear on the screen 
 
 ![31](https://user-images.githubusercontent.com/58623315/211284847-a8ba1e50-ea86-491f-8516-267bb19e5064.jpg)
 
@@ -162,7 +162,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![37](https://user-images.githubusercontent.com/58623315/211290374-ef5373e3-431b-4a37-87d2-4a94671a1a53.jpg)
 
-3. Add the Invoice Number, Invoice. Save and submit the form as shown below 
+3. Add the Invoice Number and Invoice Date. Save and submit the form as shown below 
 
 ![41](https://user-images.githubusercontent.com/58623315/211293251-c8b272d2-4744-427e-b452-2b19b2864a3a.jpg)
 
