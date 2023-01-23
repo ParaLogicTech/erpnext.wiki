@@ -62,7 +62,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![109](https://user-images.githubusercontent.com/58623315/213684061-1326e40c-0fb0-47c8-b7aa-dd3c3ef6aabd.jpg)
 
-9. Payment Schedule will select by default based on the Vehicle model, but if you want to change it, you can change it by drag down option as shown below.
+9. The payment schedule will be selected by default based on the vehicle model, but if you want to change it, you can do so by using the drop-down option shown below.
 
 ![12](https://user-images.githubusercontent.com/58623315/211006361-9d1088e1-e4d3-4c82-9e6b-bead0d0ef8a5.jpg)
 
@@ -74,7 +74,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![14](https://user-images.githubusercontent.com/58623315/211008875-b9640478-6ca0-4462-a37b-7c8e7ff35f6c.jpg)
 
-12. After filling out all the details, save and submit. Now the status of the Vehicle Booking Order is **"To Receive Payment"** and **"Vehicle Booking Order Number"** has been generated. Also, a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery statuses. 
+12. After filling out all the details, save and submit. Now the status of the Vehicle Booking Order is **"To Receive Payment"** and **"Vehicle Booking Order Number"** has been generated. Additionally, a Dashboard is now showing on the top of Vehicle Booking Order, where we can easily track down the Payment and Delivery statuses. 
 
 ![15 (1)](https://user-images.githubusercontent.com/58623315/211014408-c828cafd-0bf6-4300-a399-e6ac43c455db.jpg)
 
@@ -85,7 +85,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![18](https://user-images.githubusercontent.com/58623315/211259105-d13758d6-684e-4a40-af77-b29488ae241e.jpg)
 
-2. After clicking on the Customer Payment, a new document **"New Vehicle Booking Payment"** show. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will be fetched from the Vehicle Booking Order.
+2. A new form **"New Vehicle Booking Payment"** show. Payment Type, Party Type, Posting Date, Vehicle Booking Order and Party Name will be fetched from the Vehicle Booking Order.
 
 ![19](https://user-images.githubusercontent.com/58623315/211259483-40bc18af-0ed7-43be-9951-77b4439dfb91.jpg)
 
@@ -101,7 +101,6 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![111](https://user-images.githubusercontent.com/58623315/213690887-2eeba25e-ecee-4c9e-bc2c-c9752b7b75f5.jpg)
 
-
 6. Now Vehicle Booking Order status is **"To Assign Allocation"**
 
 ![24](https://user-images.githubusercontent.com/58623315/211264420-c7493a9c-0daa-4a55-b88e-ab346aeb37a3.jpg)
@@ -109,7 +108,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
  ## **To Assign Allocation**
 
-1. Once we receive the complete payment, we allocate the vehicle to the customer by clicking the **"Select Allocation"** button on top right. 
+1. After Payment, allocate the vehicle to the customer by clicking the **"Select Allocation"** button on top right. 
 
 ![25](https://user-images.githubusercontent.com/58623315/211265137-b39c7d4c-b4d5-485b-aa30-115002a0444f.jpg)
 
@@ -159,7 +158,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![36](https://user-images.githubusercontent.com/58623315/211289696-0e8a9f5e-6dff-4b17-a4cd-a0c784b44a76.jpg)
 
-2. The New Vehicle Invoice form appears on the screen. Supplier, Vehicle Booking Order, Received Date and other details are already filled in from the Vehicle Booking Order.
+2. New Vehicle Invoice form appears on the screen. Supplier, Vehicle Booking Order, Received Date and other details are already filled in from the Vehicle Booking Order.
 
 ![37](https://user-images.githubusercontent.com/58623315/211290374-ef5373e3-431b-4a37-87d2-4a94671a1a53.jpg)
 
