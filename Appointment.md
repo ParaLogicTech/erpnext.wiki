@@ -18,11 +18,11 @@
 
 ![99](https://user-images.githubusercontent.com/58623315/213401354-606626a9-e131-42a2-b4e1-9f2772ad5483.jpg)
 
-4. Select Customer. Once you select the Customer, all the Customer's Vehicle show up.
+4. Select Customer. Once you select the Customer, all the Customer's Vehicle will show.
 
 ![100](https://user-images.githubusercontent.com/58623315/213402461-705f5d2a-2699-4ef5-82eb-a69a9ddc1fe0.jpg)
 
-5. Select the vehicle. After selection of Vehicle, all Vehicle Details will be filled in the Vehicle section.
+5. Select the vehicle. After selection of Vehicle, all Vehicle data will be filled in the Vehicle Details section.
 
 ![101](https://user-images.githubusercontent.com/58623315/213403315-6db689a0-05e5-46ce-bf68-c9ae341176d6.jpg)
 
@@ -30,7 +30,7 @@
 
 ![102](https://user-images.githubusercontent.com/58623315/213404490-cb5a1ed7-3777-4f84-9361-db9a447de28f.jpg)
 
-7. A quick entry form appears. Enter all the details and save.
+7. A quick entry form will appear. Enter all the details and save.
 
 ![103](https://user-images.githubusercontent.com/58623315/213405262-84bf4bec-de87-4ebb-9e27-9a06ec617a09.jpg)
 
@@ -42,7 +42,7 @@
 
 ![105](https://user-images.githubusercontent.com/58623315/213406946-6cc86cc7-c720-4b4d-9dd1-82bb246aeae0.jpg)
 
-10. If Customer want to reschedule the Appointment, then click on the Status button on the top right of the Appointment and Select **Reschdule** option. 
+10. If Customer want to reschedule the Appointment, then click on the Status button on the top right of the Appointment and Select **Reschedule** option. 
 
 ![106](https://user-images.githubusercontent.com/58623315/213407895-88b9c38d-51a1-4046-9a14-5b4d5ea8f82a.jpg)
 
