@@ -116,7 +116,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![112](https://user-images.githubusercontent.com/58623315/213693189-aaab7195-e0c0-4503-83d1-9e7dda141f98.jpg)
 
-3. Select the Vehicle Unit by clicking the **Select Vehicle (Unit)** button on top right of Vehicle Booking order.
+3. Click on **Select Vehicle (Unit)** button on top right of Vehicle Booking order.
 
 ![113](https://user-images.githubusercontent.com/58623315/213695150-7ee2af9c-4648-4670-a08c-fed26b22af0c.jpg)
 
@@ -139,7 +139,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![31](https://user-images.githubusercontent.com/58623315/211284847-a8ba1e50-ea86-491f-8516-267bb19e5064.jpg)
 
-3.Supplier, Customer and Vehicle details are already filled from the Vehicle Booking Order. Add the Transporter details like Transporter, Driver and Bilty Number as shown below.
+3.Add the Transporter details like Transporter, Driver and Bilty Number as shown below. Rest of the details are already filled from the Vehicle Booking Order.
 
 ![32](https://user-images.githubusercontent.com/58623315/211286750-89eefa78-070e-4ca6-b54c-ac05db47f42f.jpg)
 
@@ -147,7 +147,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![33](https://user-images.githubusercontent.com/58623315/211286797-6973b4de-84c2-473f-9006-31afef017038.jpg)
 
-5. Status of Vehicle Booking Order is **Receive Invoice** 
+5. Status of Vehicle Booking Order is **To Receive Invoice** 
 
 ![35](https://user-images.githubusercontent.com/58623315/211288852-c9a035cc-f939-4444-aac0-334ea856ea80.jpg)
 
@@ -158,7 +158,7 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ![36](https://user-images.githubusercontent.com/58623315/211289696-0e8a9f5e-6dff-4b17-a4cd-a0c784b44a76.jpg)
 
-2. New Vehicle Invoice form appears on the screen. Supplier, Vehicle Booking Order, Received Date and other details are already filled in from the Vehicle Booking Order.
+2. New Vehicle Invoice form will appear on the screen. Supplier, Vehicle Booking Order, Received Date and other details are already filled in from the Vehicle Booking Order.
 
 ![37](https://user-images.githubusercontent.com/58623315/211290374-ef5373e3-431b-4a37-87d2-4a94671a1a53.jpg)
 
@@ -173,15 +173,15 @@ To create a Vehicle Booking Order against an Opportunity, click on **Vehicle Boo
 
 ## **To Deliver Vehicle** 
 
-1. Click on Deliver Vehicle button the top of Vehicle Booking Order, New Vehicle Delivery form shows.
+1. Click on **Deliver Vehicle** button the top of Vehicle Booking Order, New Vehicle Delivery form shows.
 
 ![43](https://user-images.githubusercontent.com/58623315/211293886-7cd0f534-ac58-47b8-b56e-78e75c696bf7.jpg)
 
-2. Customer and Vehicle details are already filled up from the Vehicle Booking Order. Add Broker, Transporter, Receiver Contact, Transport Receipt No (Bilty) in the Received by section as shown below
+2. Add Broker, Transporter, Receiver Contact, Transport Receipt No (Bilty) in the Received by section. Customer and Vehicle details are already filled up from the Vehicle Booking Order. 
 
 ![46](https://user-images.githubusercontent.com/58623315/211295482-94525b0e-ef35-4b78-8ab4-63c35863fdd4.jpg)
 
-3. Add Delivery details as shown below
+3. Add **Delivery Details** as shown below
 
 ![45](https://user-images.githubusercontent.com/58623315/211295126-92e6d7bd-114c-4355-9b5b-194e954f2b74.jpg)
 
