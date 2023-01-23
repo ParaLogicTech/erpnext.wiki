@@ -30,11 +30,11 @@ There are two ways of making Repair Order
 
 ![56](https://user-images.githubusercontent.com/58623315/212844603-8b53264f-26c9-4975-9789-65eaf9b2589e.jpg)
 
-3. Select Advisor and Service Manager as shown below.
+5. Select Advisor and Service Manager as shown below.
 
 ![57](https://user-images.githubusercontent.com/58623315/212845087-4fa989c9-ce8d-4a23-8881-3c2ab8151c94.jpg)
 
-4. After selecting Customer, **Customer Vehicle** section shows up where we get all details of Vehicles owned by the Customer.
+6. After selecting Customer, **Customer Vehicle** section will display all details of Vehicles owned by the Customer.
 
 ![58](https://user-images.githubusercontent.com/58623315/212853621-acfcf0b3-5e07-4e1a-8deb-63a26e4890b2.jpg)
 
@@ -68,16 +68,17 @@ There are two ways of making Repair Order
 
 ![65](https://user-images.githubusercontent.com/58623315/212862645-a128acd4-33ba-4386-8501-15b7909a5c78.jpg)
 
-2. A new Vehicle Service Receipt showed up. Save and submit the form, as all the details have already been filled in by the Repair Order, after going through all the details in the form.
+2. A new Vehicle Service Receipt will appear. Save and submit the form, as all the details have already been filled in by the Repair Order, after going through all the details in the form.
 
 ![66](https://user-images.githubusercontent.com/58623315/212863715-a240a1a7-f6c2-4d8a-a868-e37e9b0c1f1a.jpg)
 
 ###  **Sales Order For the Service**
-1. Click on the **Create**  button on the top right of the Repair Order and select the Sales Order (Service) from the drag down menu as shown below.
+
+1. Click on the **Create**  button on the top right of the Repair Order and select the Sales Order (Service) from the drop down menu as shown below.
 
 ![67](https://user-images.githubusercontent.com/58623315/212864659-a0c659d6-dc45-48bf-8a77-2932d4527d10.jpg)
 
-2. A new sales order form open ups and all the details already been filled from the Repair Order.
+2. A new sales order form will open and all the details already been filled from the Repair Order.
 
 ![68](https://user-images.githubusercontent.com/58623315/212865552-b4f43045-80c4-4962-a91a-bf94c217a53c.jpg)
 
@@ -87,21 +88,23 @@ There are two ways of making Repair Order
 
 4. Save and Submit the form.
 
+
 ### **Sales Order For the Materials**
 
 1. Click on the **Create** button on the top right of the Repair Order and select the Sales Order (Material) from the drag down menu as shown below.
 
 ![70](https://user-images.githubusercontent.com/58623315/212867160-ff8be0b8-3c2d-44ff-b6f2-c4f45a9fff67.jpg)
 
-2. A new sales order form open ups and all the details already been filled from the RO.
+2. A new sales order form will open and all the details already been filled from the RO.
 
 ![72](https://user-images.githubusercontent.com/58623315/212868648-279ae810-9d86-4a1e-a899-7122d93484aa.jpg)
 
-3. Add the Parts and Other item used during the service in the item table as shown below.
+3. Add the Parts and Other item which will be use during the service in the item table as shown below.
 
 ![71](https://user-images.githubusercontent.com/58623315/212868821-a34115e6-5d74-4f4f-9d80-e5c8670ecb99.jpg)
 
 4. Save and Submit the form.
+
 
 ### **Delivery Note**
 
@@ -133,7 +136,7 @@ There are two ways of making Repair Order
 
 ![78](https://user-images.githubusercontent.com/58623315/212873141-20efe272-4fd9-4df1-851e-8aff47f89d5c.jpg)
 
-4. Add the payment details in the Payment details (either its in form of cash or Credit Card). If the Customer paid the extra amount, then the change amount shown as below. 
+4. Add the in the Payment details section (either it will be in form of cash or Credit Card). If the Customer paid the extra amount, then the change amount shown as below. 
 
 ![81](https://user-images.githubusercontent.com/58623315/212876332-c70e7880-f34e-403c-8c06-c95179d420d7.jpg)
  
@@ -144,12 +147,11 @@ There are two ways of making Repair Order
 
 ### **Gate Pass**
 
-1. Once we are done with the payment and service of the vehicle, we create the Gate Pass
-2. Click on the **Vehicle** button on the top right of the Repair Order and select Create Gate Pass.
+1. Once we are done with the payment and service of the vehicle, we create the Gate Pass. Click on the **Vehicle** button on the top right of the Repair Order and select Create Gate Pass.
 
 ![83](https://user-images.githubusercontent.com/58623315/212878373-48f3b236-b449-4325-8aa7-51c46ee43d20.jpg)
 
-4. All the details already filled from the RO in Gate Pass. Go through the details, then save and submit the Gate Pass.
+2. All the details already filled from the Repair Order in Gate Pass. Go through the details, then save and submit the Gate Pass.
 
 ![84](https://user-images.githubusercontent.com/58623315/212878733-1db8d554-522c-4c13-bc98-6ef2bb9542df.jpg)
 
@@ -191,7 +193,7 @@ There are two ways of making Repair Order
 
 ![91](https://user-images.githubusercontent.com/58623315/212911352-af324f13-4e33-4073-8210-3bda37d51575.jpg)
 
-2. Click on service button at the top right. Click on the request PDI.
+2. Click on service button at the top right. Click on the **Request PDI**.
 
 ![92](https://user-images.githubusercontent.com/58623315/212913297-cfc7c9f3-2e0e-4d7d-af24-44324f9f6b5b.jpg)
 
@@ -199,11 +201,11 @@ There are two ways of making Repair Order
 
 ![93](https://user-images.githubusercontent.com/58623315/212913643-0c997ffb-53aa-494a-af7c-0214c08c1fbc.jpg)
 
-4. Again click on the service button and select Create Repair Order option.
+4. Again click on the service button and select **Create Repair Order** option.
 
 ![94](https://user-images.githubusercontent.com/58623315/212914222-67d9aa51-12a1-4917-b534-b40d27d0f795.jpg)
 
-4. A new Repair Order form appear on the screen named as Pre-Delivery Inspection 
+4. A new Repair Order form will appear open named as Pre-Delivery Inspection 
 
 ![95](https://user-images.githubusercontent.com/58623315/212915765-d36b91a6-4281-4483-a4ce-9e76dd34470c.jpg)
 
@@ -213,6 +215,3 @@ There are two ways of making Repair Order
 1. **Project Workshop** represents the workshop where the work is being done
 2. **Project Type represents** the kind of work that is being done
 3. **Project Template** represents the parts and labour required
-
-
-
