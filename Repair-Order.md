@@ -26,7 +26,7 @@ There are two ways of making Repair Order
 
 ![55 (1)](https://user-images.githubusercontent.com/58623315/212843520-dd073e28-5ce4-4735-b361-5c99ebfa145d.jpg)
 
-4. Add Voice of Customer. The service detailing required by the Customer.
+4. Add Voice of Customer.
 
 ![56](https://user-images.githubusercontent.com/58623315/212844603-8b53264f-26c9-4975-9789-65eaf9b2589e.jpg)
 
@@ -50,7 +50,7 @@ There are two ways of making Repair Order
 
 ![61](https://user-images.githubusercontent.com/58623315/212857605-2ddd767a-a909-407a-832b-4bff31ac7f22.jpg)
 
-9. Add Project Template, check mark on Panel Work (if the project type is of Body Shop). Add Panel Details as shown below.
+9. Add Project Template, and check mark on Panel Work (if panel work required). Add Panel Details as shown below.
 
 ![62](https://user-images.githubusercontent.com/58623315/212858859-93245a81-f9d4-4db7-8198-5d1150193471.jpg)
 
@@ -64,6 +64,7 @@ There are two ways of making Repair Order
 
  
 ### **To Receive Vehicle**
+
 1. Select **Vehicle** button on the top right of Repair Order and choose Receive Vehicle from the drop down menu.
 
 ![65](https://user-images.githubusercontent.com/58623315/212862645-a128acd4-33ba-4386-8501-15b7909a5c78.jpg)
@@ -95,7 +96,7 @@ There are two ways of making Repair Order
 
 ![70](https://user-images.githubusercontent.com/58623315/212867160-ff8be0b8-3c2d-44ff-b6f2-c4f45a9fff67.jpg)
 
-2. A new sales order form will open and all the details already been filled from the RO.
+2. A new sales order form will open and all the details already been filled from the Repair Order.
 
 ![72](https://user-images.githubusercontent.com/58623315/212868648-279ae810-9d86-4a1e-a899-7122d93484aa.jpg)
 
@@ -215,3 +216,4 @@ There are two ways of making Repair Order
 1. **Project Workshop** represents the workshop where the work is being done
 2. **Project Type represents** the kind of work that is being done
 3. **Project Template** represents the parts and labour required
+4. **Voice of Customer** represent the service detailing required by the Customer.
