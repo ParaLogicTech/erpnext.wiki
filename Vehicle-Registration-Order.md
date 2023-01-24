@@ -5,7 +5,7 @@ There are two ways of making Vehicle Registration Order
 1. From Vehicle Booking Order
 2. From Vehicle Registration Order
 
-1. # From Vehicle Booking Order
+# 1. From Vehicle Booking Order
 
 > Home > Vehicle > Bookings > Vehicle Booking Order
 
@@ -59,7 +59,7 @@ There are two ways of making Vehicle Registration Order
 8. Now the Vehicle Registration Order is Completed.
 
 
-#  From Vehicle Registration Order
+# 2. From Vehicle Registration Order
 
 > Home > Vehicle > Vehicle Registration > Vehicle Registration Order
 
