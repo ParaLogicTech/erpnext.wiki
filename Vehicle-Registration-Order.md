@@ -5,9 +5,9 @@ There are two ways of making Vehicle Registration Order
 1. From Vehicle Booking Order
 2. From Vehicle Registration Order
 
-# From Vehicle Booking Order
+1. # From Vehicle Booking Order
 
-> Home > Vehicle > Vehicle Registration > Vehicle Registration Order
+> Home > Vehicle > Bookings > Vehicle Booking Order
 
 1. Go to the Vehicle Booking Order list and click on the completed VBO.
 2. Press the **Registration** button on the top of VBO.
@@ -57,3 +57,15 @@ There are two ways of making Vehicle Registration Order
 6. Add Accounting Entries, Reference Date and Number in the Accounting Dimensions Section
 7. Save and Submit.
 8. Now the Vehicle Registration Order is Completed.
+
+
+#  From Vehicle Registration Order
+
+> Home > Vehicle > Vehicle Registration > Vehicle Registration Order
+
+1. Go to the Vehicle Booking Order list and click on **New** button.
+2. Add Payment Customer, Registration Name as shown below
+3. Add Vehicle Details as shown below
+4. Add Registration Details as shown below
+5. Save and Submit the form.
+6. Repeat the same above steps for the Payments, Registration Receipts and Sales Invoice.
