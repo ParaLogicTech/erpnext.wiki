@@ -14,6 +14,8 @@ Vehicle Quotation: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Quotati
 
 Vehicle Booking Order: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Booking-Order
 
+Vehicle Registration Order: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Registration-Order
+
 Appointment: https://github.com/ParaLogicTech/erpnext/wiki/Appointment
 
 Repair Order: https://github.com/ParaLogicTech/erpnext/wiki/Repair-Order
