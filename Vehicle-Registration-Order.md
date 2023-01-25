@@ -66,7 +66,7 @@ There are two ways of making Vehicle Registration Order
 
 > Home > Vehicle > Vehicle Registration > Vehicle Registration Order
 
-1. Go to the Vehicle Booking Order list and click on **New** button.
+1. Go to the Vehicle Registration list and click on **New** button.
 2. Add Payment Customer, Registration Name as shown below
 3. Add Vehicle Details as shown below
 4. Add Registration Details as shown below
