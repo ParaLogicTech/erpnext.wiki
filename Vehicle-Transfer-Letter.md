@@ -4,10 +4,10 @@
 
 There are two ways of making a Vehicle Transfer Letter 
 
-1. From Vehicle Booking Order
-2. From Vehicle Transfer Letter Manually
+1. Create through Vehicle Booking Order
+2. Create Vehicle Transfer Letter Manually
 
-# 1. From Vehicle Booking Order
+# 1. Create through Vehicle Booking Order
 
 > Home > Vehicle > Bookings > Vehicle Booking Order
 
@@ -18,7 +18,7 @@ There are two ways of making a Vehicle Transfer Letter
 5. Add the Customer **New Owner**
 6. Save and Submit the form.
 
-# From Vehicle Transfer Letter Manually
+# Create Vehicle Transfer Letter Manually
 
 > Home > Vehicle > Vehicle Registration > Vehicle Transfer Letter
 
