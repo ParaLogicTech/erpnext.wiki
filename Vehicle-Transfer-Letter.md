@@ -1,6 +1,8 @@
 #   How to Make Vehicle Transfer Letter 
 
-There are two ways of making Vehicle Transfer Letter 
+![Supply Chain Diagram 1](https://user-images.githubusercontent.com/58623315/214553740-d0f04187-e5b1-482f-bf24-e70c25c1cad2.svg)
+
+There are two ways of making a Vehicle Transfer Letter 
 
 1. From Vehicle Booking Order
 2. From Vehicle Transfer Letter Manually
