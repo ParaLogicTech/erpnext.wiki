@@ -1,6 +1,6 @@
 #   How to Make Vehicle Transfer Letter 
 
-![Supply Chain Diagram 1](https://user-images.githubusercontent.com/58623315/214553740-d0f04187-e5b1-482f-bf24-e70c25c1cad2.svg)
+![Supply Chain Diagram 1 (2)](https://user-images.githubusercontent.com/58623315/214557406-70169400-ac57-4472-8821-481bee68edcb.svg)
 
 There are two ways of making a Vehicle Transfer Letter 
 
