@@ -58,7 +58,7 @@ There are two ways of making Repair Order
 
 ![63](https://user-images.githubusercontent.com/58623315/212860076-6c3a59cf-3224-442c-8314-4ed9c374a5f2.jpg)
 
-11. After submission of the Repair Order, a Repair Order Number will automatically generated. While the status of Repair order is **To Receive Vehicle**. A Stats dashboard is updating the Repair Order and Payment Statuses.
+11. After submission of Repair Order, a Repair Order Number will be generated automatically. While the status of Repair order is **To Receive Vehicle**. A Stats dashboard is updating the Repair Order and Payment Statuses.
 
 ![64](https://user-images.githubusercontent.com/58623315/212861880-5a5daaf1-7cf2-4fbe-b6dd-5db84b5f61d2.jpg)
 
@@ -83,7 +83,7 @@ There are two ways of making Repair Order
 
 ![68](https://user-images.githubusercontent.com/58623315/212865552-b4f43045-80c4-4962-a91a-bf94c217a53c.jpg)
 
-3. Add the rates of Body and Paint labour in the Item section as shown below
+3. Add the rates of labour (Mechanical or Body and Paint) in the Item section as shown below
 
 ![69](https://user-images.githubusercontent.com/58623315/212866289-f51c648f-f3c8-4a4f-9c93-8fe22e5cacb5.jpg)
 
@@ -100,7 +100,7 @@ There are two ways of making Repair Order
 
 ![72](https://user-images.githubusercontent.com/58623315/212868648-279ae810-9d86-4a1e-a899-7122d93484aa.jpg)
 
-3. Add the Parts and Other item which will be use during the service in the item table as shown below.
+3. Add the Parts and Other item which will be used during the service in the item table as shown below.
 
 ![71](https://user-images.githubusercontent.com/58623315/212868821-a34115e6-5d74-4f4f-9d80-e5c8670ecb99.jpg)
 
@@ -133,11 +133,11 @@ There are two ways of making Repair Order
 
 ![77](https://user-images.githubusercontent.com/58623315/212872473-6c9b8ae0-82df-4933-849d-c92801d21fa0.jpg)
 
-3. Items to be billed will be filled from the both sales order (service & material)
+3. Items to be billed will fill from the both sales order (service & material)
 
 ![78](https://user-images.githubusercontent.com/58623315/212873141-20efe272-4fd9-4df1-851e-8aff47f89d5c.jpg)
 
-4. Add the in the Payment details section (either it will be in form of cash or Credit Card). If the Customer paid the extra amount, then the change amount shown as below. 
+4. Fill in Payment details section (either it will be in form of cash or Credit Card). If the Customer paid the extra amount, then the change amount shown as below. 
 
 ![81](https://user-images.githubusercontent.com/58623315/212876332-c70e7880-f34e-403c-8c06-c95179d420d7.jpg)
  
