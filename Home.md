@@ -16,6 +16,8 @@ Vehicle Booking Order: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Boo
 
 Vehicle Registration Order: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Registration-Order
 
+Vehicle Transfer Letter: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Transfer-Letter
+
 Appointment: https://github.com/ParaLogicTech/erpnext/wiki/Appointment
 
 Repair Order: https://github.com/ParaLogicTech/erpnext/wiki/Repair-Order
