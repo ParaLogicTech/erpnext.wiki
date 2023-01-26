@@ -21,3 +21,5 @@ Appointment: https://github.com/ParaLogicTech/erpnext/wiki/Appointment
 Repair Order: https://github.com/ParaLogicTech/erpnext/wiki/Repair-Order
 
 # **Vehicle Reports**
+
+Vehicle Tracking Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Tracking-Sheet-(Report)
