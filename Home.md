@@ -25,3 +25,5 @@ Repair Order: https://github.com/ParaLogicTech/erpnext/wiki/Repair-Order
 Vehicle Tracking Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Tracking-Sheet---Report
 
 Vehicle Service Summary: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Service-Summary---Report
+
+Appointment Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Appointment-Sheet---Report
