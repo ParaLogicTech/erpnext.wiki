@@ -6,7 +6,7 @@
 
 1. Day to Day tracking of appointments along with the summary of total appointments of the day.
 
-![screencapture-testerp-hyundai-south-app-query-report-Appointment-Sheet-2023-01-27-16_02_29](https://user-images.githubusercontent.com/58623315/215071165-ba063645-14e1-4f96-b256-e3d1f30f328a.jpg)
+![13](https://user-images.githubusercontent.com/58623315/215087957-785c8959-dda9-41a8-8591-7cc7614aea79.jpg)
 
 2. Easily track down the status of the appointments 
 
