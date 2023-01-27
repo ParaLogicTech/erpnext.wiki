@@ -27,3 +27,5 @@ Vehicle Tracking Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Tr
 Vehicle Service Summary: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Service-Summary---Report
 
 Appointment Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Appointment-Sheet---Report
+
+Vehicle Allocation Register: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Allocation-Register---Report
