@@ -10,7 +10,13 @@
 
 2. Easily track down the status of the appointments 
 
+![11](https://user-images.githubusercontent.com/58623315/215087374-e5640110-e1ac-4f61-9743-ddbba1bdd8c4.jpg)
 
 3. Summary of a daily reminder of the appointments through SMS
 
+![12](https://user-images.githubusercontent.com/58623315/215087459-6ab1993c-b75d-47c8-b1b9-e5d211dc2a6e.jpg)
+
 4. Also, you can add remarks to the sheet without opening each appointment individually.
+
+![14](https://user-images.githubusercontent.com/58623315/215087805-c4ff7d68-78d2-48c2-9556-9cc3e631eb83.jpg)
+
