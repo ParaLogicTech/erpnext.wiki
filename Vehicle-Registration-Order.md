@@ -12,12 +12,31 @@ There are two ways of making Vehicle Registration Order
 
 > Home > Vehicle > Bookings > Vehicle Booking Order
 
+![24 (1)](https://user-images.githubusercontent.com/58623315/215424346-5d0d91df-4811-4c76-a6d4-ac69cd91855d.jpg)
+
 1. Go to the Vehicle Booking Order list and click on the completed VBO.
+
+![25](https://user-images.githubusercontent.com/58623315/215424398-c8f1f5b9-22dc-4d68-ba86-4ecf169fb38b.jpg)
+
 2. Press the **Registration** button on the top of VBO.
+
+![26](https://user-images.githubusercontent.com/58623315/215425184-7786c0fe-0db3-4ec7-8e69-ddc128951983.jpg)
+
 3. Select the **Registration Order**.
+
+![27](https://user-images.githubusercontent.com/58623315/215425668-d65e18df-a50d-4b88-ab61-f46302d916a3.jpg)
+
 4. The Vehicle Registration Order form will open, where all details have already been filled in by the Vehicle Booking Order.
+
+![28](https://user-images.githubusercontent.com/58623315/215426723-bada194b-4feb-4aff-bac0-49af8db1a2db.jpg)
+
 5. Add Registration details as shown below
+
+![29](https://user-images.githubusercontent.com/58623315/215427350-4d45cbf9-79e3-4f37-92f5-a5368e814f3c.jpg)
+
 6. Save and Submit form. Now the Status of Vehicle Registration Order is To Pay Authority.
+
+![31](https://user-images.githubusercontent.com/58623315/215427930-7c94e33b-0bc2-40bd-bf06-4ae1eeb554ee.jpg)
 
 ## To Pay Authority
 
