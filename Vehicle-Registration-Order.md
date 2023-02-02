@@ -135,9 +135,15 @@ There are two ways of making Vehicle Registration Order
 
 6. Add details in **Accounting entries table** in **Accounting Dimension** section.
 
+![52](https://user-images.githubusercontent.com/58623315/216283438-d9092405-2887-4978-a096-b9d9d45b93a6.jpg)
+
 7. Add Reference Date and Number as shown below.
 
+![53](https://user-images.githubusercontent.com/58623315/216283834-182ee326-ca9d-48f7-8d6f-3ae2aa4eda47.jpg)
+
 8. Save and Submit. Now the Vehicle Registration Order is Completed.
+
+![54](https://user-images.githubusercontent.com/58623315/216284693-ea246cf1-5601-4f36-a17e-fd7481789d59.jpg)
 
 
 # 2. Create Vehicle Registration Order Manually
