@@ -40,37 +40,82 @@ There are two ways of making Vehicle Registration Order
 
 ## To Pay Authority
 
-### Authority Payment 
+### Authority Payment*
 
 1. Click on the Payment button on the right top of Vehicle Registration Order and select **Authority Payment**.
+
+![36](https://user-images.githubusercontent.com/58623315/216261184-01da7ac4-2f8f-47f4-8e11-f9eaef74e6aa.jpg)
+
 2. A Journal Entry will open. Add Series and User Remarks as shown below.
-3. Add details in **Accounting Dimensions** section.
+
+![37](https://user-images.githubusercontent.com/58623315/216261667-5929c109-6d86-4b20-8650-ffc48386e55a.jpg)
+
+3. Add details in **Accounting entries table** in **Accounting Dimension** section.
+
+![38](https://user-images.githubusercontent.com/58623315/216270378-cc58537a-7758-4e79-831a-899ae374e5ee.jpg)
+
 4. Add Reference Date and Number as shown below.
+
+![39](https://user-images.githubusercontent.com/58623315/216270772-46680f6e-968a-4064-b5db-d37086d74850.jpg)
+
 5. Save and Submit the entry. Now the Vehicle Registration Order status is To Receive Receipt.
 
 ### Customer Payment 
 
-1. Click on the Payment button on the right top of Vehicle Registration Order and select **Authority Payment**.
+1. Click on the Payment button on the right top of Vehicle Registration Order and select **Customer Payment**.
+
+![32](https://user-images.githubusercontent.com/58623315/216257747-ed7f1165-31a6-4769-bf0a-b3aa48a265ad.jpg)
+
 2. A Journal Entry will open. Add Series and User Remarks as shown below.
-3. Add details in **Accounting Dimensions** section.
+
+![33](https://user-images.githubusercontent.com/58623315/216259016-a28bb44a-11bd-485c-86f9-ef49042e965f.jpg)
+
+3. Add details in **Accounting entries table** in **Accounting Dimension** section.
+
+![34](https://user-images.githubusercontent.com/58623315/216259905-a4073a2c-5a6d-4875-af64-45c7f6208bbb.jpg)
+
 4. Add Reference Date and Number as shown below.
+
+![35](https://user-images.githubusercontent.com/58623315/216260308-7ba1dba5-68e3-4aaf-8322-9a7ccc94096e.jpg)
+
+
 5. Save and Submit the entry. Now the Vehicle Registration Order status is To Receive Receipt.
 
 ### Closing Entry 
 
 1. Click on the Closing Entry button on the right top of Vehicle Registration Order.
+
+![40](https://user-images.githubusercontent.com/58623315/216270870-b13cf199-80de-4e33-aaed-d056be78a498.jpg)
+
 2. A Journal Entry will open. Add Series and User Remarks as shown below.
-3. Add details in **Accounting Dimensions** section.
+
+![41](https://user-images.githubusercontent.com/58623315/216270947-701344d9-6e5a-41b3-916f-a327750ee5fe.jpg)
+
+3. Add details in **Accounting entries table** in **Accounting Dimension** section.
+
+![42](https://user-images.githubusercontent.com/58623315/216271525-4ade2ebd-e4de-4b29-9347-25eaafa92a79.jpg)
+
 4. Add Reference Date and Number as shown below.
+
+![43](https://user-images.githubusercontent.com/58623315/216271759-f5038390-ddfd-4c3a-a393-b53401781d61.jpg)
+
 5. Save and Submit the entry. Now the Vehicle Registration Order status is To Receive Receipt.
 
 ## To Receive Receipt
+
 1. Click on the Registration Receipt button on the top right of Vehicle Registration Order. 
-2. Vehicle Registration Receipt will open where all the details already filled. 
-3. Add Registration No and Call Date in Registration Details section. 
-4. Save and Submit. Now the  Vehicle Registration Order status is **To Bill**
+
+![44](https://user-images.githubusercontent.com/58623315/216273069-d820407a-e3a3-49d9-a383-1cc10c4444d1.jpg)
+
+2. Add Registration No and Call Date in Registration Details section as the rest of the details have already been filled.
+
+![45](https://user-images.githubusercontent.com/58623315/216274273-de8f4d90-a88e-49ed-8e16-8f28cde2d8d1.jpg)
+
+
+3. Save and Submit. Now the  Vehicle Registration Order status is **To Bill**
 
 ## To Bill
+
 1. Click on the **Create Invoice** button on the top right of Vehicle Registration Order. 
 2. New Sales Invoice will open, where all the details already filled up from the  Vehicle Registration Order. 
 3. Save and Submit the sales invoice. 
