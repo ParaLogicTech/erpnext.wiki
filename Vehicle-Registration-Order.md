@@ -111,19 +111,33 @@ There are two ways of making Vehicle Registration Order
 
 ![45](https://user-images.githubusercontent.com/58623315/216274273-de8f4d90-a88e-49ed-8e16-8f28cde2d8d1.jpg)
 
-
 3. Save and Submit. Now the  Vehicle Registration Order status is **To Bill**
 
 ## To Bill
 
-1. Click on the **Create Invoice** button on the top right of Vehicle Registration Order. 
+1. Click on the **Create Invoice** button on the top right of Vehicle Registration Order.
+
+![46](https://user-images.githubusercontent.com/58623315/216282520-1f48c363-26ee-4cd5-b99a-bb4ffd38ebd6.jpg)
+
 2. New Sales Invoice will open, where all the details already filled up from the  Vehicle Registration Order. 
+
+![49 (1)](https://user-images.githubusercontent.com/58623315/216282705-2bbf6162-88c7-43c2-936f-4f00700bcb90.jpg)
+
 3. Save and Submit the sales invoice. 
+
 4. Click on the Create button on the top right of sales invoice and select payment as shown below
-5. New Journal Entry will open where all the details already filled. 
-6. Add Accounting Entries, Reference Date and Number in the Accounting Dimensions Section
-7. Save and Submit.
-8. Now the Vehicle Registration Order is Completed.
+
+![50 (1)](https://user-images.githubusercontent.com/58623315/216282775-8e392a76-0ffd-4ab4-b87c-019ea7fb2e87.jpg)
+
+5. A Journal Entry will open. Add Series and User Remarks as shown below.
+
+![51](https://user-images.githubusercontent.com/58623315/216282985-a0dbbfc1-1d71-4d06-90e9-f7118307086d.jpg)
+
+6. Add details in **Accounting entries table** in **Accounting Dimension** section.
+
+7. Add Reference Date and Number as shown below.
+
+8. Save and Submit. Now the Vehicle Registration Order is Completed.
 
 
 # 2. Create Vehicle Registration Order Manually
