@@ -1,5 +1,8 @@
 An Opportunity is a qualified lead
 
+![Opportunity](https://user-images.githubusercontent.com/58623315/220321787-0e687174-e1bb-44e7-9980-3ae6486993d8.svg)
+
+
 # **How to Create an Opportunity**
 
 There are two ways of making opportunities. 
