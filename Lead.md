@@ -1,5 +1,9 @@
 **A lead is a potential customer who might be interested in your products or services.**
 
+
+![Lead](https://user-images.githubusercontent.com/58623315/220301328-d77b490b-5765-4c5e-bf00-3b1907668829.svg)
+
+
 To access the Lead list, go to:
 
 > Home > CRM > Sales Pipeline > Lead
