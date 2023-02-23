@@ -154,8 +154,11 @@ There are two ways of making Vehicle Registration Order
 
 1. Go to the Vehicle Registration list and click on **New** button.
 
+![1](https://user-images.githubusercontent.com/58623315/220903245-1194fa7f-6700-4d2d-861f-b27cfb8822ce.jpg)
 
 2. Add Payment Customer, Registration Name as shown below
+
+![2](https://user-images.githubusercontent.com/58623315/220903359-7a77522c-af5b-42bb-a4a5-e13900016f01.jpg)
 
 3. Add Vehicle Details as shown below
 
