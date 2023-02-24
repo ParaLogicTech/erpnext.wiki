@@ -162,7 +162,11 @@ There are two ways of making Vehicle Registration Order
 
 3. Add Vehicle Details as shown below
 
-4. Add Registration Details as shown below
+![3 (1)](https://user-images.githubusercontent.com/58623315/221122766-a4c87c6d-4248-4348-bea7-2486887945de.jpg)
+
+4. Add Registration Details as shown below while pricing details already fetch up from the system
+
+![4 (1)](https://user-images.githubusercontent.com/58623315/221122912-6badacab-2a88-457b-b3d8-37931bd3efc9.jpg)
 
 5. Save and Submit the form.
 
