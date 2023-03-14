@@ -41,23 +41,23 @@ From the Lead Form select "Opportunity" under the Create drop down as shown be
 
 # **Following Up and Tracking Communication**
 
-1. To schedule follow up reminders click on **Schedule Follow Up** under the **Communication** drop-down button on the top right as shown below 
+1. To schedule Follow up reminders click on **Schedule Follow Up** under the **Communication** drop-down button on the top right as shown below 
 
 ![3](https://user-images.githubusercontent.com/58623315/206684176-c81bc181-a211-44ba-8a0a-1202374403cc.png)
 
-2. On clicking the Schedule Follow Up button, a popup window will appear where you can add the follow-up date/days along with the discussion points, as shown below
+2. On clicking the Schedule Follow Up button, a popup window will appear where you can add the Follow-up date/days along with the discussion points, as shown below
 
 ![25](https://user-images.githubusercontent.com/58623315/206686486-42cdb92b-81c4-400e-913b-89f2506d7699.png)
 
-3. Once you schedule the follow-up, it'll be added to the follow-up table as below
+3. Once you schedule the Follow-up, it'll be added to the Follow-up table as below
 
 ![35](https://user-images.githubusercontent.com/58623315/206717030-290567a3-14b0-4f56-aea7-407475e9beb1.png)
 
-4. Once you take a follow up, you can submit the communication details, such as the actual contact date and remarks, by clicking **Submit Communication** under **Communication** drop-down button on the top right corner of the Opportunity form
+4. Once you take a Follow up, you can submit the communication details, such as the actual contact date and remarks, by clicking **Submit Communication** under **Communication** drop-down button on the top right corner of the Opportunity form
 
 ![33](https://user-images.githubusercontent.com/58623315/206713278-5123dd1d-c88f-4194-afba-1f290b79dfe5.png)
 
-5. After submitting the communication, remarks will be added at the end of the opportunity form while the actual contact date will be set in the follow up table as shown below
+5. After submitting the communication, remarks will be added at the end of the opportunity form while the actual contact date will be set in the Follow up table as shown below
 
 ![34](https://user-images.githubusercontent.com/58623315/206716658-ba69ab18-5f54-41fc-b9e1-3f4ba418bde1.png)
 
