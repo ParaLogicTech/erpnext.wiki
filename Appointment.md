@@ -1,4 +1,4 @@
-## How to Make Appointments
+## How to Create Appointments
 
 ![Appointment  (2)](https://user-images.githubusercontent.com/58623315/213701582-3f44657c-f634-4b20-b0b6-7084a6828b35.svg)
 
