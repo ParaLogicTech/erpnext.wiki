@@ -1,4 +1,4 @@
-# How to create Items 
+# How to Create Items 
 
 >Stock > Items 
 
