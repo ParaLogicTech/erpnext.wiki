@@ -1,4 +1,4 @@
-# How to make Customer
+# How to Create Customer
 
 >Selling > Customers 
 
