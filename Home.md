@@ -20,6 +20,10 @@ Appointment: https://github.com/ParaLogicTech/erpnext/wiki/Appointment
 
 Repair Order: https://github.com/ParaLogicTech/erpnext/wiki/Repair-Order
 
+Customer: https://github.com/ParaLogicTech/erpnext/wiki/Customer
+
+Item: https://github.com/ParaLogicTech/erpnext/wiki/Items
+
 # **Vehicle Reports**
 
 Vehicle Tracking Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Tracking-Sheet---Report
@@ -29,3 +33,5 @@ Vehicle Service Summary: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-S
 Appointment Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Appointment-Sheet---Report
 
 Vehicle Allocation Register: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Allocation-Register---Report
+
+Vehicle Maintenance Schedule Report: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Maintenance-Schedule-Report
