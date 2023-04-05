@@ -15,7 +15,7 @@ Following are the benefits of Vehicle Maintenance Schedule
 4. Age column show the age of the vehicle which is calculated from the delivery date 
 5. Status column shows the update about the customer call.
 6. Communication column show the customer responses to the calls
-7.
+
 
 ## Communication 
 
