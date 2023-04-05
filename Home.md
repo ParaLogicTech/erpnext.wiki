@@ -24,6 +24,8 @@ Customer: https://github.com/ParaLogicTech/erpnext/wiki/Customer
 
 Item: https://github.com/ParaLogicTech/erpnext/wiki/Items
 
+Purchase Order: https://github.com/ParaLogicTech/erpnext/wiki/Purchase-Order
+
 # **Reports**
 
 Vehicle Tracking Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Tracking-Sheet---Report
