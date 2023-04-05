@@ -1,6 +1,6 @@
 # How to Create Items 
 
->Stock > Items 
+> Home > Stock > Items 
 
 1. Click on Add Item Button on the right top
 2. Add Item Code, Item Name as shown below
