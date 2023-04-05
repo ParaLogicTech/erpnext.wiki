@@ -10,6 +10,24 @@
 6. In the Item section, select Item Name or Code and Quantity
 7. In the Tax and Charges template, select Tax template 
 8. Save and Submit the Purchase Order.  
+9. Now the status of the Purchase Order is To Receive and Bill
+
+## To Receive an Order
+
+1. Click on the Create button on the top right of Purchase Order and select Purchase Receipt as shown below
+2. Purchase Receipt appeared on the screen where much of the information is pre-filled from the Purchase Order
+3. In the Item table, add the receiving quantity (if received half items).
+4. Save and submit the Purchase Receipt.
+5, Now the status of the Purchase Order is To bill.
+
+## To Bill
+
+1. Click on the Create button on the top right of Purchase Receipt and select Purchase Invoice as shown below
+2. Go through the details in the purchase invoice.
+3. Save and submit. 
+4. Now the Purchase Order status is completed. 
+
+
 
 
 
