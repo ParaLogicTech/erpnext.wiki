@@ -28,6 +28,8 @@ Purchase Order: https://github.com/ParaLogicTech/erpnext/wiki/Purchase-Order
 
 Supplier: https://github.com/ParaLogicTech/erpnext/wiki/Supplier
 
+Employee: https://github.com/ParaLogicTech/erpnext/wiki/Employee
+
 # **Reports**
 
 Vehicle Tracking Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Tracking-Sheet---Report
