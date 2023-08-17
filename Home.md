@@ -41,3 +41,5 @@ Appointment Sheet: https://github.com/ParaLogicTech/erpnext/wiki/Appointment-She
 Vehicle Allocation Register: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Allocation-Register---Report
 
 Vehicle Maintenance Schedule Report: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Maintenance-Schedule-Report
+
+# **Workflows**
