@@ -43,3 +43,5 @@ Vehicle Allocation Register: https://github.com/ParaLogicTech/erpnext/wiki/Vehic
 Vehicle Maintenance Schedule Report: https://github.com/ParaLogicTech/erpnext/wiki/Vehicle-Maintenance-Schedule-Report
 
 # **Workflows**
+
+https://github.com/ParaLogicTech/erpnext/wiki/Workflow 
