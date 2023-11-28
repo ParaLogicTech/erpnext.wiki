@@ -19,7 +19,7 @@
 2. Purchase Receipt appeared on the screen where much of the information is pre-filled from the Purchase Order
 3. Add the receiving quantity (if received half of the items) in the Item table.
 4. Save and submit the Purchase Receipt.
-5, Now the status of the Purchase Order is To bill.
+5. Now the status of the Purchase Order is To bill.
 
 ## To Bill
 
