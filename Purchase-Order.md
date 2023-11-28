@@ -23,19 +23,27 @@
 
 ![tempsnip](https://github.com/ParaLogicTech/erpnext/assets/58623315/a0dfe526-d399-4dd7-b83f-1ea0100dfc8c)
 
-## To Receive an Order
+## How to Create Purchase Receipt 
 
 1. Click on the Create button on the top right of Purchase Order and select Purchase Receipt as shown below
+
+![Untitled](https://github.com/ParaLogicTech/erpnext/assets/58623315/818c4d12-171c-4013-9b3d-80c55c2e7417)
+
 2. If  items are imported then make sure to add a Letter of Credit to the purchase receipt as shown below
-3. Purchase Receipt appeared on the screen where much of the information is pre-filled from the Purchase Order
-4. Add the receiving quantity (if received half of the items) in the Item table.
-5. Add the Serial number in the serialized items.
-6. Save and submit the Purchase Receipt.
-7. Now the status of the Purchase Order is To bill.
 
-## To Bill
+![Untitled 1png](https://github.com/ParaLogicTech/erpnext/assets/58623315/7a2c072c-5649-4ffe-aa2a-861e6677af9b)
 
-1. Click on the Create button on the top right of Purchase Receipt and select Purchase Invoice as shown below
+3. Add the Serial number in the serialized items.
+4. Save and submit the Purchase Receipt.
+5. Now the status of the Purchase Order is To bill.
+
+![tempsni1p](https://github.com/ParaLogicTech/erpnext/assets/58623315/c7ce0c6c-913e-4566-9eb0-97c9dd3dce05)
+
+## How to Create Purchase Invoice 
+
+1. Click on the Create button on the top right of Purchase Receipt and select Purchase Invoice as shown below.
+
+
 2. Go through the details in the purchase invoice.
 3. Save and submit. 
 4. Now the Purchase Order status is completed. 
