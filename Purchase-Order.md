@@ -19,7 +19,9 @@
 ![tempsnip](https://github.com/ParaLogicTech/erpnext/assets/58623315/a91acc4a-5e58-4f8f-b439-093c9a773668)
 
 5. Save and Submit the Purchase Order.  
-6. Now the status of the Purchase Order is To Receive and Bill
+6. Now the status of the Purchase Order is To Receive and Bill.
+
+![tempsnip](https://github.com/ParaLogicTech/erpnext/assets/58623315/a0dfe526-d399-4dd7-b83f-1ea0100dfc8c)
 
 ## To Receive an Order
 
