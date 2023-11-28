@@ -16,10 +16,11 @@
 
 1. Click on the Create button on the top right of Purchase Order and select Purchase Receipt as shown below
 2. If  items are imported then make sure to add a Letter of Credit to the purchase receipt as shown below
-2. Purchase Receipt appeared on the screen where much of the information is pre-filled from the Purchase Order
-3. Add the receiving quantity (if received half of the items) in the Item table.
-4. Save and submit the Purchase Receipt.
-5. Now the status of the Purchase Order is To bill.
+3. Purchase Receipt appeared on the screen where much of the information is pre-filled from the Purchase Order
+4. Add the receiving quantity (if received half of the items) in the Item table.
+5. Add the Serial number in the serialized items.
+6. Save and submit the Purchase Receipt.
+7. Now the status of the Purchase Order is To bill.
 
 ## To Bill
 
