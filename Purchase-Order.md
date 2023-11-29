@@ -43,6 +43,7 @@
 
 1. Click on the Create button on the top right of Purchase Receipt and select Purchase Invoice as shown below.
 
+![PRCPT](https://github.com/ParaLogicTech/erpnext/assets/58623315/7924bd4c-997d-4b18-8121-27566358a150)
 
 2. Go through the details in the purchase invoice.
 3. Save and submit. 
